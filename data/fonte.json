@@ -1,0 +1,8 @@
+{
+  "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2020-2024.zip",
+  "obtido_em_utc": "2026-12-29T18:54:51+00:00",
+  "bytes": 75876258,
+  "sha256": "7080522e28dda4a0ede638214f8ab714e456357c428fcd267410c3a5a9dc42e7",
+  "arquivo_interno": "COMPLAINTS_RECEIVED_2020-2024.txt",
+  "dicionario_url": "https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt"
+}
