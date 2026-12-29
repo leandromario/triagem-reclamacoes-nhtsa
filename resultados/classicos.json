@@ -1,0 +1,449 @@
+{
+  "fonte_sha256": "7080522e28dda4a0ede638214f8ab714e456357c428fcd267410c3a5a9dc42e7",
+  "elegiveis_sha256": "77eb5904fc7f2218bd91bcc8806f55fc94c600d5a4d4eff3e2d4fb66f3c4e4ae",
+  "exclusoes_duplicatas_entre_periodos": {
+    "2023": {
+      "AIR BAGS": 2,
+      "ELECTRICAL SYSTEM": 10,
+      "ENGINE": 27,
+      "EXTERIOR LIGHTING": 1,
+      "FUEL SYSTEM, DIESEL": 3,
+      "FUEL SYSTEM, GASOLINE": 1,
+      "FUEL/PROPULSION SYSTEM": 1,
+      "POWER TRAIN": 8,
+      "POWER TRAIN:AXLE ASSEMBLY": 1,
+      "SERVICE BRAKES": 1,
+      "SERVICE BRAKES, HYDRAULIC": 1,
+      "STEERING": 8,
+      "STRUCTURE": 1,
+      "STRUCTURE:BODY": 3,
+      "SUSPENSION": 2,
+      "TIRES": 1,
+      "TRAILER HITCHES": 2,
+      "VISIBILITY": 3,
+      "VISIBILITY/WIPER": 2,
+      "VISIBILITY:SUN/MOON ROOF ASSEMBLY": 1,
+      "VISIBILITY:WINDSHIELD": 2
+    },
+    "2024": {
+      "AIR BAGS": 218,
+      "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE": 5,
+      "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE": 1,
+      "AIR BAGS:SRS MALFUNCTION WARNING LAMP/LIGHT": 2,
+      "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA": 5,
+      "ELECTRICAL SYSTEM": 37,
+      "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL": 1,
+      "ELECTRICAL SYSTEM:12V/24V/48V BATTERY:CABLES": 2,
+      "ELECTRICAL SYSTEM:ADAS": 2,
+      "ELECTRICAL SYSTEM:ADAS:AUTONOMOUS/SELF DRIVING": 1,
+      "ELECTRICAL SYSTEM:ADAS:AUTONOMOUS/SELF DRIVING:SOFTWARE": 1,
+      "ELECTRICAL SYSTEM:ADAS:DRIVER MONITORING:CAMERA/SENSOR": 1,
+      "ELECTRICAL SYSTEM:HORN": 1,
+      "ELECTRICAL SYSTEM:IGNITION:ANTI-THEFT:CONTROL MODULE": 1,
+      "ELECTRICAL SYSTEM:IGNITION:ANTI-THEFT:IMMOBILIZER/PROXIMITY:KEY/SENDER": 1,
+      "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY": 1,
+      "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY:MANAGEMENT SYSTEM/ENERGY CONTROL MODULE (BMS/BECM)": 1,
+      "ELECTRICAL SYSTEM:SOFTWARE": 1,
+      "ENGINE": 78,
+      "ENGINE AND ENGINE COOLING": 11,
+      "ENGINE AND ENGINE COOLING:ENGINE:OIL/LUBRICATION": 3,
+      "ENGINE AND ENGINE COOLING:ENGINE:OIL/LUBRICATION:PUMP": 1,
+      "ENGINE AND ENGINE COOLING:EXHAUST SYSTEM:EMISSION CONTROL": 1,
+      "EQUIPMENT": 2,
+      "EQUIPMENT:APPLIANCE:AIR CONDITIONER": 2,
+      "EQUIPMENT:ELECTRICAL:INFOTAINMENT": 1,
+      "EQUIPMENT:ELECTRICAL:INFOTAINMENT:BLUETOOTH/WIFI": 2,
+      "EQUIPMENT:RECREATIONAL VEHICLE/TRAILER": 1,
+      "EXTERIOR LIGHTING": 8,
+      "EXTERIOR LIGHTING:HEADLIGHTS": 2,
+      "FORWARD COLLISION AVOIDANCE": 1,
+      "FORWARD COLLISION AVOIDANCE: ADAPTIVE CRUISE CONTROL:SOFTWARE:SIGNAGE/SIGNAL RECOGNITION": 1,
+      "FORWARD COLLISION AVOIDANCE:SOFTWARE:PEDESTRIAN/CYCLIST/OBJECT/OBSTACLE/ RECOGNITION": 1,
+      "FUEL SYSTEM, DIESEL": 8,
+      "FUEL SYSTEM, DIESEL:DELIVERY:FUEL PUMP": 2,
+      "FUEL SYSTEM, GASOLINE": 8,
+      "FUEL SYSTEM, GASOLINE:DELIVERY": 1,
+      "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP": 3,
+      "FUEL SYSTEM, OTHER:DELIVERY:FUEL PUMP": 2,
+      "FUEL/PROPULSION SYSTEM": 3,
+      "LATCHES/LOCKS/LINKAGES": 1,
+      "POWER TRAIN": 18,
+      "POWER TRAIN:AUTOMATIC TRANSMISSION": 4,
+      "POWER TRAIN:AUTOMATIC TRANSMISSION:INTERNAL:GEARS": 1,
+      "POWER TRAIN:AXLE ASSEMBLY": 1,
+      "POWER TRAIN:MANUAL TRANSMISSION": 1,
+      "SEAT BELTS": 1,
+      "SEATS": 1,
+      "SEATS:FRONT ASSEMBLY:HEAD RESTRAINT": 1,
+      "SERVICE BRAKES": 5,
+      "SERVICE BRAKES, AIR:ANTILOCK:ABS WARNING LIGHT": 4,
+      "SERVICE BRAKES, AIR:ANTILOCK:CONTROL UNIT/MODULE": 3,
+      "SERVICE BRAKES, AIR:ANTILOCK:MODULATOR": 4,
+      "SERVICE BRAKES, AIR:DISC:CALIPER": 1,
+      "SERVICE BRAKES, HYDRAULIC": 78,
+      "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE": 4,
+      "SERVICE BRAKES, HYDRAULIC:POWER ASSIST:VACUUM": 1,
+      "STEERING": 18,
+      "STEERING:COLUMN": 2,
+      "STRUCTURE": 8,
+      "STRUCTURE:BODY": 10,
+      "STRUCTURE:BODY:BUMPERS": 1,
+      "STRUCTURE:BODY:DOOR": 1,
+      "STRUCTURE:BODY:ROOF AND PILLARS": 7,
+      "STRUCTURE:FRAME AND MEMBERS": 3,
+      "STRUCTURE:INTERIOR PANELS:DASHBOARD": 1,
+      "SUSPENSION": 3,
+      "SUSPENSION:FRONT:MOTORCYCLE FORK/SWINGARM": 1,
+      "TIRES": 5,
+      "TIRES:TREAD/BELT": 2,
+      "VEHICLE SPEED CONTROL": 4,
+      "VEHICLE SPEED CONTROL:ACCELERATOR PEDAL": 1,
+      "VISIBILITY": 1,
+      "VISIBILITY:DEFROSTER/DEFOGGER/HVAC SYSTEM": 1,
+      "VISIBILITY:FIXED PANARAMIC ROOF/SKY LIGHT ASSEMBLY": 1,
+      "VISIBILITY:GLASS, SIDE/REAR": 1,
+      "VISIBILITY:POWER WINDOW DEVICES AND CONTROLS": 1,
+      "VISIBILITY:REARVIEW MIRRORS/DEVICES": 1,
+      "VISIBILITY:WINDSHIELD": 2,
+      "WHEELS": 2
+    }
+  },
+  "total_duplicatas_entre_periodos": 711,
+  "categorias": [
+    "ENGINE",
+    "POWER TRAIN",
+    "ELECTRICAL SYSTEM",
+    "STEERING",
+    "AIR BAGS"
+  ],
+  "candidatas": [
+    {
+      "categoria": "ENGINE",
+      "treino": 16630,
+      "validacao": 7053,
+      "teste_elegivel": 7452,
+      "selecionada": true
+    },
+    {
+      "categoria": "POWER TRAIN",
+      "treino": 11395,
+      "validacao": 4477,
+      "teste_elegivel": 4979,
+      "selecionada": true
+    },
+    {
+      "categoria": "ELECTRICAL SYSTEM",
+      "treino": 9910,
+      "validacao": 3139,
+      "teste_elegivel": 3547,
+      "selecionada": true
+    },
+    {
+      "categoria": "STEERING",
+      "treino": 9479,
+      "validacao": 3930,
+      "teste_elegivel": 3803,
+      "selecionada": true
+    },
+    {
+      "categoria": "AIR BAGS",
+      "treino": 7402,
+      "validacao": 2530,
+      "teste_elegivel": 2444,
+      "selecionada": true
+    }
+  ],
+  "suporte": {
+    "treino": {
+      "ENGINE": 16630,
+      "POWER TRAIN": 11395,
+      "ELECTRICAL SYSTEM": 9910,
+      "STEERING": 9479,
+      "AIR BAGS": 7402
+    },
+    "validacao": {
+      "ENGINE": 7053,
+      "POWER TRAIN": 4477,
+      "ELECTRICAL SYSTEM": 3139,
+      "STEERING": 3930,
+      "AIR BAGS": 2530
+    },
+    "teste": {
+      "ENGINE": 7452,
+      "POWER TRAIN": 4979,
+      "ELECTRICAL SYSTEM": 3547,
+      "STEERING": 3803,
+      "AIR BAGS": 2444
+    }
+  },
+  "preparados_sha256": "c3c5f2e3b0278ed4f5ce478010f520406c466acc58d5775357fa6a2e694a9fff",
+  "casos_treino": 54816,
+  "casos_validacao": 21129,
+  "vetorizador": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 80000,
+    "sublinear_tf": true
+  },
+  "regressao": {
+    "solver": "lbfgs",
+    "max_iter": 500,
+    "random_state": 42
+  },
+  "peso_escolhido": null,
+  "validacao_2023": {
+    "majoritaria": {
+      "f1_macro": 0.10010645092612305,
+      "casos": 21129,
+      "validas": 21129,
+      "cobertura": 1.0,
+      "por_categoria": {
+        "ENGINE": {
+          "precisao": 0.3338066164986511,
+          "revocacao": 1.0,
+          "f1": 0.5005322546306152,
+          "suporte": 7053
+        },
+        "POWER TRAIN": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 4477
+        },
+        "ELECTRICAL SYSTEM": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 3139
+        },
+        "STEERING": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 3930
+        },
+        "AIR BAGS": {
+          "precisao": 0.0,
+          "revocacao": 0.0,
+          "f1": 0.0,
+          "suporte": 2530
+        }
+      },
+      "sem_suporte": [],
+      "confusao": {
+        "ENGINE": {
+          "ENGINE": 7053,
+          "POWER TRAIN": 0,
+          "ELECTRICAL SYSTEM": 0,
+          "STEERING": 0,
+          "AIR BAGS": 0,
+          "INVÁLIDA": 0
+        },
+        "POWER TRAIN": {
+          "ENGINE": 4477,
+          "POWER TRAIN": 0,
+          "ELECTRICAL SYSTEM": 0,
+          "STEERING": 0,
+          "AIR BAGS": 0,
+          "INVÁLIDA": 0
+        },
+        "ELECTRICAL SYSTEM": {
+          "ENGINE": 3139,
+          "POWER TRAIN": 0,
+          "ELECTRICAL SYSTEM": 0,
+          "STEERING": 0,
+          "AIR BAGS": 0,
+          "INVÁLIDA": 0
+        },
+        "STEERING": {
+          "ENGINE": 3930,
+          "POWER TRAIN": 0,
+          "ELECTRICAL SYSTEM": 0,
+          "STEERING": 0,
+          "AIR BAGS": 0,
+          "INVÁLIDA": 0
+        },
+        "AIR BAGS": {
+          "ENGINE": 2530,
+          "POWER TRAIN": 0,
+          "ELECTRICAL SYSTEM": 0,
+          "STEERING": 0,
+          "AIR BAGS": 0,
+          "INVÁLIDA": 0
+        }
+      },
+      "ajuste_s": 0.01809906799462624,
+      "inferencia_s": 0.0005519420010386966,
+      "classe_majoritaria": "ENGINE"
+    },
+    "tfidf_sem_pesos": {
+      "f1_macro": 0.9174316225685357,
+      "casos": 21129,
+      "validas": 21129,
+      "cobertura": 1.0,
+      "por_categoria": {
+        "ENGINE": {
+          "precisao": 0.8917672589176726,
+          "revocacao": 0.9322274209556217,
+          "f1": 0.9115485928185221,
+          "suporte": 7053
+        },
+        "POWER TRAIN": {
+          "precisao": 0.8939254486884491,
+          "revocacao": 0.8677685950413223,
+          "f1": 0.8806528391703502,
+          "suporte": 4477
+        },
+        "ELECTRICAL SYSTEM": {
+          "precisao": 0.8902522154055896,
+          "revocacao": 0.8321121376234469,
+          "f1": 0.8602008891816236,
+          "suporte": 3139
+        },
+        "STEERING": {
+          "precisao": 0.969187675070028,
+          "revocacao": 0.9684478371501273,
+          "f1": 0.9688176148657248,
+          "suporte": 3930
+        },
+        "AIR BAGS": {
+          "precisao": 0.962338171832091,
+          "revocacao": 0.9695652173913043,
+          "f1": 0.965938176806458,
+          "suporte": 2530
+        }
+      },
+      "sem_suporte": [],
+      "confusao": {
+        "ENGINE": {
+          "ENGINE": 6575,
+          "POWER TRAIN": 293,
+          "ELECTRICAL SYSTEM": 138,
+          "STEERING": 19,
+          "AIR BAGS": 28,
+          "INVÁLIDA": 0
+        },
+        "POWER TRAIN": {
+          "ENGINE": 436,
+          "POWER TRAIN": 3885,
+          "ELECTRICAL SYSTEM": 105,
+          "STEERING": 36,
+          "AIR BAGS": 15,
+          "INVÁLIDA": 0
+        },
+        "ELECTRICAL SYSTEM": {
+          "ENGINE": 301,
+          "POWER TRAIN": 140,
+          "ELECTRICAL SYSTEM": 2612,
+          "STEERING": 59,
+          "AIR BAGS": 27,
+          "INVÁLIDA": 0
+        },
+        "STEERING": {
+          "ENGINE": 29,
+          "POWER TRAIN": 24,
+          "ELECTRICAL SYSTEM": 45,
+          "STEERING": 3806,
+          "AIR BAGS": 26,
+          "INVÁLIDA": 0
+        },
+        "AIR BAGS": {
+          "ENGINE": 32,
+          "POWER TRAIN": 4,
+          "ELECTRICAL SYSTEM": 34,
+          "STEERING": 7,
+          "AIR BAGS": 2453,
+          "INVÁLIDA": 0
+        }
+      },
+      "ajuste_s": 14.975330002998817,
+      "inferencia_s": 1.528469024997321
+    },
+    "tfidf_balanceado": {
+      "f1_macro": 0.9173023250645936,
+      "casos": 21129,
+      "validas": 21129,
+      "cobertura": 1.0,
+      "por_categoria": {
+        "ENGINE": {
+          "precisao": 0.9172019985724482,
+          "revocacao": 0.9109598752303985,
+          "f1": 0.9140702802674634,
+          "suporte": 7053
+        },
+        "POWER TRAIN": {
+          "precisao": 0.8835278276481149,
+          "revocacao": 0.8793835157471521,
+          "f1": 0.8814508004030001,
+          "suporte": 4477
+        },
+        "ELECTRICAL SYSTEM": {
+          "precisao": 0.8617260186076355,
+          "revocacao": 0.8556865243708187,
+          "f1": 0.8586956521739131,
+          "suporte": 3139
+        },
+        "STEERING": {
+          "precisao": 0.968757937515875,
+          "revocacao": 0.9704834605597964,
+          "f1": 0.9696199313588407,
+          "suporte": 3930
+        },
+        "AIR BAGS": {
+          "precisao": 0.9472073450650345,
+          "revocacao": 0.9786561264822135,
+          "f1": 0.9626749611197511,
+          "suporte": 2530
+        }
+      },
+      "sem_suporte": [],
+      "confusao": {
+        "ENGINE": {
+          "ENGINE": 6425,
+          "POWER TRAIN": 346,
+          "ELECTRICAL SYSTEM": 219,
+          "STEERING": 20,
+          "AIR BAGS": 43,
+          "INVÁLIDA": 0
+        },
+        "POWER TRAIN": {
+          "ENGINE": 355,
+          "POWER TRAIN": 3937,
+          "ELECTRICAL SYSTEM": 126,
+          "STEERING": 37,
+          "AIR BAGS": 22,
+          "INVÁLIDA": 0
+        },
+        "ELECTRICAL SYSTEM": {
+          "ENGINE": 201,
+          "POWER TRAIN": 147,
+          "ELECTRICAL SYSTEM": 2686,
+          "STEERING": 61,
+          "AIR BAGS": 44,
+          "INVÁLIDA": 0
+        },
+        "STEERING": {
+          "ENGINE": 17,
+          "POWER TRAIN": 21,
+          "ELECTRICAL SYSTEM": 49,
+          "STEERING": 3814,
+          "AIR BAGS": 29,
+          "INVÁLIDA": 0
+        },
+        "AIR BAGS": {
+          "ENGINE": 7,
+          "POWER TRAIN": 5,
+          "ELECTRICAL SYSTEM": 37,
+          "STEERING": 5,
+          "AIR BAGS": 2476,
+          "INVÁLIDA": 0
+        }
+      },
+      "ajuste_s": 14.370262837001064,
+      "inferencia_s": 1.5492009399968083
+    }
+  }
+}

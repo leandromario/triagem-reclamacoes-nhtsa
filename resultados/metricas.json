@@ -1,0 +1,264 @@
+{
+  "majoritaria": {
+    "f1_macro": 0.10074812967581048,
+    "casos": 300,
+    "validas": 300,
+    "cobertura": 1.0,
+    "por_categoria": {
+      "ENGINE": {
+        "precisao": 0.33666666666666667,
+        "revocacao": 1.0,
+        "f1": 0.5037406483790524,
+        "suporte": 101
+      },
+      "POWER TRAIN": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 67
+      },
+      "ELECTRICAL SYSTEM": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 48
+      },
+      "STEERING": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 51
+      },
+      "AIR BAGS": {
+        "precisao": 0.0,
+        "revocacao": 0.0,
+        "f1": 0.0,
+        "suporte": 33
+      }
+    },
+    "sem_suporte": [],
+    "confusao": {
+      "ENGINE": {
+        "ENGINE": 101,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "POWER TRAIN": {
+        "ENGINE": 67,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "ELECTRICAL SYSTEM": {
+        "ENGINE": 48,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "STEERING": {
+        "ENGINE": 51,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "AIR BAGS": {
+        "ENGINE": 33,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      }
+    },
+    "operacao": {
+      "ajuste_s": 0.025805776997003704,
+      "inferencia_s": 0.00021798999659949914,
+      "classe_majoritaria": "ENGINE"
+    }
+  },
+  "tfidf": {
+    "f1_macro": 0.9012949572207785,
+    "casos": 300,
+    "validas": 300,
+    "cobertura": 1.0,
+    "por_categoria": {
+      "ENGINE": {
+        "precisao": 0.8952380952380953,
+        "revocacao": 0.9306930693069307,
+        "f1": 0.912621359223301,
+        "suporte": 101
+      },
+      "POWER TRAIN": {
+        "precisao": 0.9354838709677419,
+        "revocacao": 0.8656716417910447,
+        "f1": 0.8992248062015504,
+        "suporte": 67
+      },
+      "ELECTRICAL SYSTEM": {
+        "precisao": 0.7962962962962963,
+        "revocacao": 0.8958333333333334,
+        "f1": 0.8431372549019608,
+        "suporte": 48
+      },
+      "STEERING": {
+        "precisao": 1.0,
+        "revocacao": 0.9215686274509803,
+        "f1": 0.9591836734693877,
+        "suporte": 51
+      },
+      "AIR BAGS": {
+        "precisao": 0.90625,
+        "revocacao": 0.8787878787878788,
+        "f1": 0.8923076923076924,
+        "suporte": 33
+      }
+    },
+    "sem_suporte": [],
+    "confusao": {
+      "ENGINE": {
+        "ENGINE": 94,
+        "POWER TRAIN": 1,
+        "ELECTRICAL SYSTEM": 4,
+        "STEERING": 0,
+        "AIR BAGS": 2,
+        "INVÁLIDA": 0
+      },
+      "POWER TRAIN": {
+        "ENGINE": 6,
+        "POWER TRAIN": 58,
+        "ELECTRICAL SYSTEM": 3,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "ELECTRICAL SYSTEM": {
+        "ENGINE": 3,
+        "POWER TRAIN": 2,
+        "ELECTRICAL SYSTEM": 43,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "STEERING": {
+        "ENGINE": 1,
+        "POWER TRAIN": 1,
+        "ELECTRICAL SYSTEM": 1,
+        "STEERING": 47,
+        "AIR BAGS": 1,
+        "INVÁLIDA": 0
+      },
+      "AIR BAGS": {
+        "ENGINE": 1,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 3,
+        "STEERING": 0,
+        "AIR BAGS": 29,
+        "INVÁLIDA": 0
+      }
+    },
+    "operacao": {
+      "ajuste_s": 16.86171804899641,
+      "inferencia_s": 0.023990826004592236
+    }
+  },
+  "llm": {
+    "f1_macro": 0.9046759819370453,
+    "casos": 300,
+    "validas": 300,
+    "cobertura": 1.0,
+    "por_categoria": {
+      "ENGINE": {
+        "precisao": 0.8727272727272727,
+        "revocacao": 0.9504950495049505,
+        "f1": 0.909952606635071,
+        "suporte": 101
+      },
+      "POWER TRAIN": {
+        "precisao": 0.8571428571428571,
+        "revocacao": 0.8955223880597015,
+        "f1": 0.8759124087591241,
+        "suporte": 67
+      },
+      "ELECTRICAL SYSTEM": {
+        "precisao": 0.9487179487179487,
+        "revocacao": 0.7708333333333334,
+        "f1": 0.8505747126436781,
+        "suporte": 48
+      },
+      "STEERING": {
+        "precisao": 0.9423076923076923,
+        "revocacao": 0.9607843137254902,
+        "f1": 0.9514563106796117,
+        "suporte": 51
+      },
+      "AIR BAGS": {
+        "precisao": 1.0,
+        "revocacao": 0.8787878787878788,
+        "f1": 0.9354838709677419,
+        "suporte": 33
+      }
+    },
+    "sem_suporte": [],
+    "confusao": {
+      "ENGINE": {
+        "ENGINE": 96,
+        "POWER TRAIN": 5,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "POWER TRAIN": {
+        "ENGINE": 5,
+        "POWER TRAIN": 60,
+        "ELECTRICAL SYSTEM": 1,
+        "STEERING": 1,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "ELECTRICAL SYSTEM": {
+        "ENGINE": 5,
+        "POWER TRAIN": 4,
+        "ELECTRICAL SYSTEM": 37,
+        "STEERING": 2,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "STEERING": {
+        "ENGINE": 0,
+        "POWER TRAIN": 1,
+        "ELECTRICAL SYSTEM": 1,
+        "STEERING": 49,
+        "AIR BAGS": 0,
+        "INVÁLIDA": 0
+      },
+      "AIR BAGS": {
+        "ENGINE": 4,
+        "POWER TRAIN": 0,
+        "ELECTRICAL SYSTEM": 0,
+        "STEERING": 0,
+        "AIR BAGS": 29,
+        "INVÁLIDA": 0
+      }
+    },
+    "operacao": {
+      "inferencia_s": 61.861983189955936,
+      "mediana_s": 0.17459166650223779,
+      "p90_s": 0.22328173099958804,
+      "tokens_entrada": 215698,
+      "tokens_saida": 2465,
+      "casos_com_tokens_entrada": 300,
+      "casos_com_tokens_saida": 300,
+      "falhas": {}
+    }
+  }
+}

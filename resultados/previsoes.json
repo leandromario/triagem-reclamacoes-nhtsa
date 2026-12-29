@@ -1,0 +1,4836 @@
+{
+  "teste_sha256": "56577da3808ce7e50a450be644e2780a36feb3300406a1eebd43895232db7aad",
+  "metodos": {
+    "majoritaria": {
+      "previsoes": [
+        {
+          "id": "e1bb33cc280d19118b551fe59cb9698d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "492b2e3352b2280a6180afa293481471",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8630d1305de5ca45f845a8a52691b154",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f4b6eae117c8c35857814bad6bf5fad9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bfbfc8337e239f17ea1637953b7f68aa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5fb8e130fd159fea9315df1ae937f073",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a05cdd951fd77ed676694cb771c0dda6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "92f907b7021ee0d1b7fd8fbebc7d0e6a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0fe4a9708aa1c428ba4d55d0df198c8f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "875f1b655bc014b0b3d3b5c3ab03244f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7475b060199014199965e0179c862868",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "51f62a4fae2f8592e6f2442e818e9578",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f49d04e03f3d4313730a4ca72abf16ee",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "229aace76b341ae0208768cdb267a985",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2b7eb30160851a38e5a8e1250c1f3151",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "79c4e16a9c8bc7da7b64d0d4546c9703",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bebd88b04d489abec29b9304823973c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "436325257f9bd31f3fde533558d525f7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "38fb5ed7894fb5879c86e15ffbd9bfbe",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ba6bbb3921086a9677bb1f66719b914d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cb2213494002440782c59e6d0f051729",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dd351fc068f8ef22c0f1900f0cf8a55b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5622f3ac1a2bc93bc864cc42734ffcd0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a513be87fd75f648fb77dfe95bbd98f6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "772ec16fbc92ce467f38781bc21c3fb5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dca4b275c46cf3b642188f7a4b6719bd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d97074ba9067e687805245935d494b62",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "72b8c9aa19a387d5d8e7807c62729c49",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5dc6ed6d7a57ecc5c74f4d87def40680",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "41aa9e55775095f136f5202f97ffaada",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "25ac129a21180b872b0fe2e1c886e817",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b7fead352452b7c34ad50ebddeee1266",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "446d99ea7ce7f62930fb220e7f268562",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0cf5d3c9bd73a4a2a7789c4e78cbcc27",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c042df1d9802108e41279f395330e3f1",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4d17cfa9d6b76fd4fb9a88ad2d557c1c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "31e9707aa02eb1ada8c72e4b3a38ccf2",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a08aa3629f3b5056211eba0a91c6b590",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d5e1fe9fc780d5040cff21d6b85691cc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "05d049d1f0a49089626c7a2c78344a57",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3522970231456dc5581f81d6fc928085",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "24420051c17f3adf564af3f6f4afbe1a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "189d0e27c32dd4636b1353ae7df15b07",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d457a9dd62c5e79d19246b9c535d7570",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bf0b565ba0732f1bc2d524905f9c3fe8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b5cec2e116de50440fb1b3ff8fa73edf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5a7788a1ddf3310eae403142246c150b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d01779272ae5e34d24ad4227d8a10d29",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "93e60fc18e8b3265d8b79203ec710c11",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9f02f27cc9fcbf049bd21be9754eadf7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2c75189eb862c55a761136ccbcd69c8e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7ea8337ed55d5b31ec2192b4a1d717c3",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "48d4dc7f45ec9f8b1195bce469b1b591",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30717053885746f0e594303c7f8cbc02",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8130e7b18a327fd70a92e403d9f420bc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e42c5c77efaa95ee9b3d4d276495b9eb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1d3b2e353b4c9b846c82a004932c9b27",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30d2e59266e3724a8a4cb295cfdb7997",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ca7f26d88d68820efe1e79ea0f12749a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a8945ce96591931fa8cb3ec0090fce29",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6ec099972a61097f28996feb06c5b12b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e57bac27c364da9a584b9cea3bf8c446",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4df3071c60b1bbcb3f639eeba67254bf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "40f2f5d9053e896207d86c8491d86544",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dbf011031641752c4a065f5f0011524e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2f6ce7e4c3cf9c627787ec2f7a32ce82",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3671e25b45e8f00ce246b42e5a3566c6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d1d05ec595f33fd72acb106beda6d717",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0e57981b62b89dc1dc153afc67f0df22",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c4fd979073ae600310803cfe3778b40c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "18c23d857c5469add2dc899f7f91c6f0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "62e3c4e738d4e4f7085b080b8b6e441c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "da17f268ccfa6810c3ee63df98887707",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "920860012dacef910cbb5485f35f404b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "449d68d45b771777b5f0aae95424c585",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e4cae57d354a110f966645d276a10273",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7cffab570030fc18c234b9d0085f5eb9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "09c8d7c654ad724f3d088b0641212682",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1f1fdff3fa1252d86d06306ed7911d4e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "841649edb11b28ed1789670888d59d4d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0edbae2622b8fc79df6eae6bc6c15f97",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "abdcb67a2e409b60c75e2d09ce516562",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "01eb106ef90fbf18ea002ec8d12e469d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "152e0e9d7efced7e3b20d6b874935dcf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "537bf943be0d39a256496913f719e225",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "23de2a1dd2a3def440f2e84513263468",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2ce68de4b5e775e94172fcd9642c1e8d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ef9ea5f2f98eabe4d44099bb3593ea92",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5e6786d56295daed6d8f80a88db39d66",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6a4bc8cd509156a27e1e8a9027f39bbd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "07b5241c12d03fb84d7bfd353b0776bc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "39d94b075d2fb474b1dcf3181138f237",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "37ea9e2c1ddbe3ed77334febad05d0ab",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b5383ea933527e24df53cde19a1ce26e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c17d3487338f17182d2910aa52d5eeab",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "881176a983e706dd06c916c5fc2b2067",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7df6421d1ec53f3f3bdbc5f81842f395",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f3b4ef7ad31090c49c1d4d9778621064",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "17dd1ede3718ecf362a7083325a9a796",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e32221d22dac445fdc64070f8ca7e637",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e4bc01a7c5297974778030220e68366c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "35dc9b4e41dfc3a9d4c24d7ca46b106b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "838cfff12c8cd81a0333d592e4948c03",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0dd1ab87a20a4446b6119fc48ffec338",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c9d7405df37216e26e7efb993b5f47c7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30cb77178065d9e5ae21c090c3e318ab",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ca97aa7b6d7418f49af20eb4b50d0d22",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8a70bd8368b94fea3e31e152b8e94bdd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a208a87bb0a984fa8121f9ac0bbd7f95",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "49b6411c585a69b173a318c7643bbe44",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8f609835a7d54af84993fad8878092a3",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "17663c0e61885a073e229bcdbd5b5819",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "374eb94c252ceac1f738f0936728de06",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1d40efc5d74addb1b54bb584b22cc5f8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4d23b84085604b5a2789e3f88b4522bf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0daea7cbe82ea9c9935119214854b854",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6a1204f29ed8e18a733c334609c00de6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "fc74eda32c4c83f076e3b9556e123b4f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5698e7958b116a8ee771fbb63fe4dbcb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9d975231a286ef466d9a9f0aeb7784f2",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f253e537c58093cd23d7327c26644347",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3f2b664ad90d50eb6fb2f014f2e69639",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2a9ee14f050883ba08536b49e541441d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ba5a11ff740cd9c840125d93796b109e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6cb0d5c31043db896fca0511c8bce430",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9274c633f75e3820c985fcc62cb32e7a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "862186facc4ef1ecd48066b366242f06",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "fbd6a275385fd5a0958bc5f41634df51",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30d832cb466575cc27383d19936948fc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "477e77ff78d48dadd9aa509128e01dc5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0a3cf31ac16ac0ec3fcee3d534dd5fdb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d01edcffcf91a55092f3a931c5de20d4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "75098c687e6686d6e3d2046acdd2fa88",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "09d73225c361e71853d88f3a9ab80c8c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3000175008b8faf00b1381d1305afe49",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bdb98f16cb8e2b9db7e68e9aafae99c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "620bc403fc3e6dd65b0bbb05e274ca3d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "eb9f15acf0c02aeca4530e8b1757a01a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f90e438ddd02ca491e3a00a0b97711ed",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "02d0d31c66c9512a2ad6a60a08c31cf1",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5ac830c4a2ad7812621a63a22c427d8e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d6e2b53123ed382b91838a596cf2ff24",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2194871ed8aefe06cdb57c2a2fbc644a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "683c7839d6df656a94188c3f2f4aa80d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "219da64df55088dc5d3898ef9ffc6310",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4e53da601db16b1c003679a5a088123c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b7f093e119ca73884b10e15a5d593f94",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4e65f4e0190cc7c047c1fc0b32baecd8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8e27430bec8bc7e0dc243ecf2ae58d2a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "178218fdef3257c8ea183b6b328c345b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8f523d8c1d0ea11783effaf53580212d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "215c3ba51f9fb2a5dccea68783e200ca",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c4da466c6e2010a2210d070458a960f4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6f649bf25b690d49cb91d42d1dc018bd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bb5b039d03f315d6afc5ce23d57560ad",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c6646f265fe9257f9fb379490ad0701e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7c210eeb0358662e986554e33f92f8f4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "179b1dc43c65365e90724a78e99b30e1",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "65442ea4c9380f4080d8ae3fc6073314",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "82dc5f585e013ede5d7962e9525fb813",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2ebb21d4d6d5de7fa9ddf44a00e2a090",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1a35a5ee916cdd5b9bb3c46eb22ea17d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "14a04c6773c8b1c3462c7cd90f89b26c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a924e6ce4584f3e7f406e0995955e28e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8bdfc2f1cd696fbad53b966464eab5fe",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "23dac4280b8a915080887524b597ff37",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "58cb9537c3ad1b931510a79b4f57616f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "48d88756c47d769fb7e380a5cf495c9c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "711bc42eea8f6b282996352348c79fe0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "43cd574ce54b1580adf008e1f2e44676",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f11d92883d22e9fc2eb0aef3a6a74d15",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "87d939ebcb0a56d3f99629fe37929e1a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "baf38136c66304eb1c760cca28e366de",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e256f9467502cfae89891ab9648c555b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "83d4e85a03c58a27bd60b8d90036670a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f1bd199ff181be70926b0ce1fd72a998",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "53e372c3513dee39ec546c8834cc2be1",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7642938e14bee78bf090499e7d5426ab",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2ce269e574fc49860b594711c2a3deb8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4923eeb02130c107f494f8929edfc596",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7d200b6363b7a29e80778a0607c87a57",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "813b7f38a8da30ab9f185662dbe2ca5e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aa35ac1e82b843eff234d1d1362abfed",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "363d1b122a97885b9d564fc5756d239f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0d3792963c8fc8f7f33f98b659f0c468",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f87ceb08d3d82892a6b60ef8816146b6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b56fe65687443deadbf8ce63d6ec17d5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0eead67f2ba1781d26c81a3cf324cd26",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9d05e51a4737c6481b1800f37dcc9c7d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "79200b085da2f41da1e7433c0f613aff",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7b872248f9fbf6a8f3b2191d1d04c3c7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0b3a57b05afffa0128e7e75e62e78f13",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c53f002e18d06dc917a258c4af41bcfd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "07054a71148de228ca841647d1c7d6c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "25826bdba92990586d3b9b595bc7607f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c352aacd29ff1580d5a74f2a0c698bc2",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a9face634a3409ee2123f19db9ee390a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5efa7adefebf0a6d64f5331527aaf2aa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "894f5a97aa96990839874d4f0145eb96",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "de11612ece90bb815722f8f7d5e0a279",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a711f1ec5ed54340e159d9de5df8d42e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "42f5e659db920a73e0280b757e1e08ae",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "21f34447832c6530ffffa0400fb8216f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4da88acff02fca9f69bf7a7616523ad0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ac9e123a1999d2c3e809618df3706cfb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ee5e6ce8f03ad53ad6e3f83214a8a66b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "094629aa19bb690a946f56ae39ff7d8f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aea07ee1d22c7304de30e09a0ab6defa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9856c15cc8f00390cfdedc7df13c2b30",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3e09c52e7dc2d5f1f3e1b5351c26d6be",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "220c4ac26c24d82756888a926f54dc65",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "50b406ba98baec62de31e0963a08d74d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1c0a3bde04a7fcbbf40126b339ccbe21",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9cfdd124a6fc084c304693f0f8327792",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ef2c5ab648348b069340411414f767a6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "13d65d06e3f4262740a79134f278aab4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ed1da4a3ead929a64af2cc18bbfcee88",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "80d8091a4c55b95ac85fe660971eb912",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cec30adf7695f1920dfeb5716af408b8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "82c744b216ff345b4c8a89c11be6e9ac",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ce667df6bfa5d3c869f3c279ac4adb71",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c8fabe60e63e6dd69142b19511d3c8fa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "319e95059c3ac8f88e682302f66b55db",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9342e47a518dc8e80e88834d451c72fd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "24541260867cba9b077d494c75179e12",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4946e3b0f99faf8babab46c2e380de1f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "fd6e09c5615a007132bc1cc6ae8d5d5c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a8a8d374ece8b040bfa25e7637ae3c3b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a7cc8a454f6391442b93e08e30bf2595",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8cf5927f7c6a388525c4156ac7e42912",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "06a1988aa1772db2043c7e5fa5e5d1fb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3407cb368c8813a266519b5d303478d8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4b66f98c288e6a2039fba044814a9484",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c2a6016a261b1d1e59a0fcc182639336",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "43ef6152d50a5e8582aea2c603312656",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1143d3a506e6dc56b12dd7c991799ed6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7203fbae321d0c0eb0737b57058eed07",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "14fb45d0809fa9648808bf066072aa1b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9340a7a0bae07f437b6dfdf485255713",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dcbb493505f2d4dfe3f3d06543ec9e40",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a398e7f6298df4b96b296b81d560d51f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "414ef101ee8ab59bf5fa9d57076105cf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b6d01449f6e6af15444942a03e85df25",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "948f0d93492b577d535949a7b18b117d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ee8a76db041363dad325ed9bd8b12b9e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ba62dee4221b5d66989f484cc53661ca",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "92211331e2179dcd4e8083794316e64b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cd2fd9f10b533e9995b6e72d3f45e7aa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b20f2c57755f48ca1aa693fd7b949637",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0d03467b86584c1645291c045d555bd9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "96e3091d866954b13c6ee003bceaa4d5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cf5131e6c9a8481b0e407afa31fb1735",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "38e176ec1f157b5152c2e2ed1cf6d991",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "832903198f936cb45aa81fabafc4ccc0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "fbc01bbe3fed7988451ff4280bea40e5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8de2cc069baef9582fe21f75e6660b44",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d9c54f34c66d14632eda4e618eb768de",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "06b5bb512b5ea224df8a2c48038d1acf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2f74e0f3f484371f2ebcfa66b9139609",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "91d9318c33819f42cb313965b51591fc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "77c1d23c8c365be0f3fe65d59e46b226",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "647e51ef8815bc8872503d97fc03764a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "084168c187c3002f2ad6dbcea8166f15",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1ddf25235c1ee98a0f622fe503333396",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "079ebacde4315e188acda6d3857f44c3",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d221e44f999c7d675609cc3823961e93",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "08198d13361680c994b39fae9165e9b9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e64dca86efdff1d0de8a84eea35465d7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "208421c4465164ed49d8e643a822aa21",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aea946f259a94e46e2516a50ad632d5a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a31351b9f17606129a3ccd15da926c76",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9ecc96d248d251825b4464935cd02947",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6e1f9d83bf6116ff60cf8af0dc1f5521",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "21b754df7f76ba2a4a71984f4c89dfd2",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6080c8e98813dcd83c6b1247ec26f048",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3e0935208a5b8f15981d42006a6aca2a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "683bfdf43c0cacc5a5f3384f9272adf3",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "393496badfe599834ad0091107885574",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c684f55c72ba390d3079cf9e3f4eed5a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e1df3f210afa3562143890aca670e842",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b8fca6688afa6612549bbcb7da138350",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aab74ad5a4edf3c0b338de0096cd2cf6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c78181b9feecb660a5e62300b9f3584d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e39320901db241f2c2010d36aa606d66",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "62ae760628f14204770f488828fb4cd2",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d055473112509a00d1b7b6181fc57801",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d5f6a8c82e3d2300cd67addaf67f75b4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f2af7356b46901e93821ee02970a8ac9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "35a917eb2e7950faee4916c23bce13bd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f2dc1097eb8abe8975ddc361318390f9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4278bf9a11cf0036498f1390fcb5e006",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "20226e58108ed0176a0c76a10eff4f47",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "46331505f5a1ec3e6e35b70ba792df0e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "93082f2cc4a5f8984beb6d312d9cfec6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aa6ba0df7a5f6e766a8cb63653465078",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "49bb2c5eb79fba2d5d7f287adfd1f952",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8b84d559e8e2e3ffa5001a908a16501f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ca884d7fab2fe358d814166312c199e9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "13674451c9bc9ffcb3cf27a7f96fb8ff",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5c14fa913c6dce004520a58096f8be88",
+          "previsao": "ENGINE"
+        }
+      ],
+      "operacao": {
+        "ajuste_s": 0.025805776997003704,
+        "inferencia_s": 0.00021798999659949914,
+        "classe_majoritaria": "ENGINE"
+      }
+    },
+    "tfidf": {
+      "previsoes": [
+        {
+          "id": "e1bb33cc280d19118b551fe59cb9698d",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "492b2e3352b2280a6180afa293481471",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "8630d1305de5ca45f845a8a52691b154",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f4b6eae117c8c35857814bad6bf5fad9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bfbfc8337e239f17ea1637953b7f68aa",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "5fb8e130fd159fea9315df1ae937f073",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a05cdd951fd77ed676694cb771c0dda6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "92f907b7021ee0d1b7fd8fbebc7d0e6a",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "0fe4a9708aa1c428ba4d55d0df198c8f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "875f1b655bc014b0b3d3b5c3ab03244f",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "7475b060199014199965e0179c862868",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "51f62a4fae2f8592e6f2442e818e9578",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "f49d04e03f3d4313730a4ca72abf16ee",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "229aace76b341ae0208768cdb267a985",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "2b7eb30160851a38e5a8e1250c1f3151",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "79c4e16a9c8bc7da7b64d0d4546c9703",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bebd88b04d489abec29b9304823973c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "436325257f9bd31f3fde533558d525f7",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "38fb5ed7894fb5879c86e15ffbd9bfbe",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "ba6bbb3921086a9677bb1f66719b914d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cb2213494002440782c59e6d0f051729",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "dd351fc068f8ef22c0f1900f0cf8a55b",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "5622f3ac1a2bc93bc864cc42734ffcd0",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "a513be87fd75f648fb77dfe95bbd98f6",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "772ec16fbc92ce467f38781bc21c3fb5",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "dca4b275c46cf3b642188f7a4b6719bd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d97074ba9067e687805245935d494b62",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "72b8c9aa19a387d5d8e7807c62729c49",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5dc6ed6d7a57ecc5c74f4d87def40680",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "41aa9e55775095f136f5202f97ffaada",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "25ac129a21180b872b0fe2e1c886e817",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b7fead352452b7c34ad50ebddeee1266",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "446d99ea7ce7f62930fb220e7f268562",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "0cf5d3c9bd73a4a2a7789c4e78cbcc27",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c042df1d9802108e41279f395330e3f1",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4d17cfa9d6b76fd4fb9a88ad2d557c1c",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "31e9707aa02eb1ada8c72e4b3a38ccf2",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "a08aa3629f3b5056211eba0a91c6b590",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "d5e1fe9fc780d5040cff21d6b85691cc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "05d049d1f0a49089626c7a2c78344a57",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "3522970231456dc5581f81d6fc928085",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "24420051c17f3adf564af3f6f4afbe1a",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "189d0e27c32dd4636b1353ae7df15b07",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d457a9dd62c5e79d19246b9c535d7570",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "bf0b565ba0732f1bc2d524905f9c3fe8",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "b5cec2e116de50440fb1b3ff8fa73edf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5a7788a1ddf3310eae403142246c150b",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "d01779272ae5e34d24ad4227d8a10d29",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "93e60fc18e8b3265d8b79203ec710c11",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "9f02f27cc9fcbf049bd21be9754eadf7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2c75189eb862c55a761136ccbcd69c8e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "7ea8337ed55d5b31ec2192b4a1d717c3",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "48d4dc7f45ec9f8b1195bce469b1b591",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "30717053885746f0e594303c7f8cbc02",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "8130e7b18a327fd70a92e403d9f420bc",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "e42c5c77efaa95ee9b3d4d276495b9eb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "1d3b2e353b4c9b846c82a004932c9b27",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30d2e59266e3724a8a4cb295cfdb7997",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "ca7f26d88d68820efe1e79ea0f12749a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a8945ce96591931fa8cb3ec0090fce29",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "6ec099972a61097f28996feb06c5b12b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e57bac27c364da9a584b9cea3bf8c446",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "4df3071c60b1bbcb3f639eeba67254bf",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "40f2f5d9053e896207d86c8491d86544",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dbf011031641752c4a065f5f0011524e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2f6ce7e4c3cf9c627787ec2f7a32ce82",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3671e25b45e8f00ce246b42e5a3566c6",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "d1d05ec595f33fd72acb106beda6d717",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "0e57981b62b89dc1dc153afc67f0df22",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "c4fd979073ae600310803cfe3778b40c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "18c23d857c5469add2dc899f7f91c6f0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "62e3c4e738d4e4f7085b080b8b6e441c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "da17f268ccfa6810c3ee63df98887707",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "920860012dacef910cbb5485f35f404b",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "449d68d45b771777b5f0aae95424c585",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e4cae57d354a110f966645d276a10273",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "7cffab570030fc18c234b9d0085f5eb9",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "09c8d7c654ad724f3d088b0641212682",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "1f1fdff3fa1252d86d06306ed7911d4e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "841649edb11b28ed1789670888d59d4d",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "0edbae2622b8fc79df6eae6bc6c15f97",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "abdcb67a2e409b60c75e2d09ce516562",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "01eb106ef90fbf18ea002ec8d12e469d",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "152e0e9d7efced7e3b20d6b874935dcf",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "537bf943be0d39a256496913f719e225",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "23de2a1dd2a3def440f2e84513263468",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "2ce68de4b5e775e94172fcd9642c1e8d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ef9ea5f2f98eabe4d44099bb3593ea92",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "5e6786d56295daed6d8f80a88db39d66",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "6a4bc8cd509156a27e1e8a9027f39bbd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "07b5241c12d03fb84d7bfd353b0776bc",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "39d94b075d2fb474b1dcf3181138f237",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "37ea9e2c1ddbe3ed77334febad05d0ab",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "b5383ea933527e24df53cde19a1ce26e",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "c17d3487338f17182d2910aa52d5eeab",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "881176a983e706dd06c916c5fc2b2067",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "7df6421d1ec53f3f3bdbc5f81842f395",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "f3b4ef7ad31090c49c1d4d9778621064",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "17dd1ede3718ecf362a7083325a9a796",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "e32221d22dac445fdc64070f8ca7e637",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "e4bc01a7c5297974778030220e68366c",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "35dc9b4e41dfc3a9d4c24d7ca46b106b",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "838cfff12c8cd81a0333d592e4948c03",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0dd1ab87a20a4446b6119fc48ffec338",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "c9d7405df37216e26e7efb993b5f47c7",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "30cb77178065d9e5ae21c090c3e318ab",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "ca97aa7b6d7418f49af20eb4b50d0d22",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8a70bd8368b94fea3e31e152b8e94bdd",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "a208a87bb0a984fa8121f9ac0bbd7f95",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "49b6411c585a69b173a318c7643bbe44",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8f609835a7d54af84993fad8878092a3",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "17663c0e61885a073e229bcdbd5b5819",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "374eb94c252ceac1f738f0936728de06",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "1d40efc5d74addb1b54bb584b22cc5f8",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "4d23b84085604b5a2789e3f88b4522bf",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "0daea7cbe82ea9c9935119214854b854",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6a1204f29ed8e18a733c334609c00de6",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "fc74eda32c4c83f076e3b9556e123b4f",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "5698e7958b116a8ee771fbb63fe4dbcb",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "9d975231a286ef466d9a9f0aeb7784f2",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "f253e537c58093cd23d7327c26644347",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "3f2b664ad90d50eb6fb2f014f2e69639",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "2a9ee14f050883ba08536b49e541441d",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "ba5a11ff740cd9c840125d93796b109e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "6cb0d5c31043db896fca0511c8bce430",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9274c633f75e3820c985fcc62cb32e7a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "862186facc4ef1ecd48066b366242f06",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "fbd6a275385fd5a0958bc5f41634df51",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "30d832cb466575cc27383d19936948fc",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "477e77ff78d48dadd9aa509128e01dc5",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "0a3cf31ac16ac0ec3fcee3d534dd5fdb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d01edcffcf91a55092f3a931c5de20d4",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "75098c687e6686d6e3d2046acdd2fa88",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "09d73225c361e71853d88f3a9ab80c8c",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "3000175008b8faf00b1381d1305afe49",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "bdb98f16cb8e2b9db7e68e9aafae99c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "620bc403fc3e6dd65b0bbb05e274ca3d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "eb9f15acf0c02aeca4530e8b1757a01a",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "f90e438ddd02ca491e3a00a0b97711ed",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "02d0d31c66c9512a2ad6a60a08c31cf1",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "5ac830c4a2ad7812621a63a22c427d8e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "d6e2b53123ed382b91838a596cf2ff24",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "2194871ed8aefe06cdb57c2a2fbc644a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "683c7839d6df656a94188c3f2f4aa80d",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "219da64df55088dc5d3898ef9ffc6310",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "4e53da601db16b1c003679a5a088123c",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "b7f093e119ca73884b10e15a5d593f94",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4e65f4e0190cc7c047c1fc0b32baecd8",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "8e27430bec8bc7e0dc243ecf2ae58d2a",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "178218fdef3257c8ea183b6b328c345b",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "8f523d8c1d0ea11783effaf53580212d",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "215c3ba51f9fb2a5dccea68783e200ca",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c4da466c6e2010a2210d070458a960f4",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "6f649bf25b690d49cb91d42d1dc018bd",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "bb5b039d03f315d6afc5ce23d57560ad",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "c6646f265fe9257f9fb379490ad0701e",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "7c210eeb0358662e986554e33f92f8f4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "179b1dc43c65365e90724a78e99b30e1",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "65442ea4c9380f4080d8ae3fc6073314",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "82dc5f585e013ede5d7962e9525fb813",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2ebb21d4d6d5de7fa9ddf44a00e2a090",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "1a35a5ee916cdd5b9bb3c46eb22ea17d",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "14a04c6773c8b1c3462c7cd90f89b26c",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "a924e6ce4584f3e7f406e0995955e28e",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "8bdfc2f1cd696fbad53b966464eab5fe",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "23dac4280b8a915080887524b597ff37",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "58cb9537c3ad1b931510a79b4f57616f",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "48d88756c47d769fb7e380a5cf495c9c",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "711bc42eea8f6b282996352348c79fe0",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "43cd574ce54b1580adf008e1f2e44676",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "f11d92883d22e9fc2eb0aef3a6a74d15",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "87d939ebcb0a56d3f99629fe37929e1a",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "baf38136c66304eb1c760cca28e366de",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "e256f9467502cfae89891ab9648c555b",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "83d4e85a03c58a27bd60b8d90036670a",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "f1bd199ff181be70926b0ce1fd72a998",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "53e372c3513dee39ec546c8834cc2be1",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "7642938e14bee78bf090499e7d5426ab",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "2ce269e574fc49860b594711c2a3deb8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4923eeb02130c107f494f8929edfc596",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "7d200b6363b7a29e80778a0607c87a57",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "813b7f38a8da30ab9f185662dbe2ca5e",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "aa35ac1e82b843eff234d1d1362abfed",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "363d1b122a97885b9d564fc5756d239f",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "0d3792963c8fc8f7f33f98b659f0c468",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "f87ceb08d3d82892a6b60ef8816146b6",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "b56fe65687443deadbf8ce63d6ec17d5",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "0eead67f2ba1781d26c81a3cf324cd26",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "9d05e51a4737c6481b1800f37dcc9c7d",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "79200b085da2f41da1e7433c0f613aff",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "7b872248f9fbf6a8f3b2191d1d04c3c7",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "0b3a57b05afffa0128e7e75e62e78f13",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c53f002e18d06dc917a258c4af41bcfd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "07054a71148de228ca841647d1c7d6c8",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "25826bdba92990586d3b9b595bc7607f",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c352aacd29ff1580d5a74f2a0c698bc2",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "a9face634a3409ee2123f19db9ee390a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "5efa7adefebf0a6d64f5331527aaf2aa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "894f5a97aa96990839874d4f0145eb96",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "de11612ece90bb815722f8f7d5e0a279",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a711f1ec5ed54340e159d9de5df8d42e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "42f5e659db920a73e0280b757e1e08ae",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "21f34447832c6530ffffa0400fb8216f",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "4da88acff02fca9f69bf7a7616523ad0",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "ac9e123a1999d2c3e809618df3706cfb",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ee5e6ce8f03ad53ad6e3f83214a8a66b",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "094629aa19bb690a946f56ae39ff7d8f",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "aea07ee1d22c7304de30e09a0ab6defa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9856c15cc8f00390cfdedc7df13c2b30",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "3e09c52e7dc2d5f1f3e1b5351c26d6be",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "220c4ac26c24d82756888a926f54dc65",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "50b406ba98baec62de31e0963a08d74d",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "1c0a3bde04a7fcbbf40126b339ccbe21",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9cfdd124a6fc084c304693f0f8327792",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "ef2c5ab648348b069340411414f767a6",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "13d65d06e3f4262740a79134f278aab4",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "ed1da4a3ead929a64af2cc18bbfcee88",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "80d8091a4c55b95ac85fe660971eb912",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "cec30adf7695f1920dfeb5716af408b8",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "82c744b216ff345b4c8a89c11be6e9ac",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "ce667df6bfa5d3c869f3c279ac4adb71",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c8fabe60e63e6dd69142b19511d3c8fa",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "319e95059c3ac8f88e682302f66b55db",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9342e47a518dc8e80e88834d451c72fd",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "24541260867cba9b077d494c75179e12",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "4946e3b0f99faf8babab46c2e380de1f",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "fd6e09c5615a007132bc1cc6ae8d5d5c",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "a8a8d374ece8b040bfa25e7637ae3c3b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a7cc8a454f6391442b93e08e30bf2595",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "8cf5927f7c6a388525c4156ac7e42912",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "06a1988aa1772db2043c7e5fa5e5d1fb",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "3407cb368c8813a266519b5d303478d8",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "4b66f98c288e6a2039fba044814a9484",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "c2a6016a261b1d1e59a0fcc182639336",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "43ef6152d50a5e8582aea2c603312656",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "1143d3a506e6dc56b12dd7c991799ed6",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "7203fbae321d0c0eb0737b57058eed07",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "14fb45d0809fa9648808bf066072aa1b",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9340a7a0bae07f437b6dfdf485255713",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "dcbb493505f2d4dfe3f3d06543ec9e40",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a398e7f6298df4b96b296b81d560d51f",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "414ef101ee8ab59bf5fa9d57076105cf",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "b6d01449f6e6af15444942a03e85df25",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "948f0d93492b577d535949a7b18b117d",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "ee8a76db041363dad325ed9bd8b12b9e",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "ba62dee4221b5d66989f484cc53661ca",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "92211331e2179dcd4e8083794316e64b",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "cd2fd9f10b533e9995b6e72d3f45e7aa",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "b20f2c57755f48ca1aa693fd7b949637",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "0d03467b86584c1645291c045d555bd9",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "96e3091d866954b13c6ee003bceaa4d5",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "cf5131e6c9a8481b0e407afa31fb1735",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "38e176ec1f157b5152c2e2ed1cf6d991",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "832903198f936cb45aa81fabafc4ccc0",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "fbc01bbe3fed7988451ff4280bea40e5",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "8de2cc069baef9582fe21f75e6660b44",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "d9c54f34c66d14632eda4e618eb768de",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "06b5bb512b5ea224df8a2c48038d1acf",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "2f74e0f3f484371f2ebcfa66b9139609",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "91d9318c33819f42cb313965b51591fc",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "77c1d23c8c365be0f3fe65d59e46b226",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "647e51ef8815bc8872503d97fc03764a",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "084168c187c3002f2ad6dbcea8166f15",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "1ddf25235c1ee98a0f622fe503333396",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "079ebacde4315e188acda6d3857f44c3",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "d221e44f999c7d675609cc3823961e93",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "08198d13361680c994b39fae9165e9b9",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "e64dca86efdff1d0de8a84eea35465d7",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "208421c4465164ed49d8e643a822aa21",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aea946f259a94e46e2516a50ad632d5a",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "a31351b9f17606129a3ccd15da926c76",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "9ecc96d248d251825b4464935cd02947",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "6e1f9d83bf6116ff60cf8af0dc1f5521",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "21b754df7f76ba2a4a71984f4c89dfd2",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "6080c8e98813dcd83c6b1247ec26f048",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "3e0935208a5b8f15981d42006a6aca2a",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "683bfdf43c0cacc5a5f3384f9272adf3",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "393496badfe599834ad0091107885574",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "c684f55c72ba390d3079cf9e3f4eed5a",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "e1df3f210afa3562143890aca670e842",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "b8fca6688afa6612549bbcb7da138350",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "aab74ad5a4edf3c0b338de0096cd2cf6",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "c78181b9feecb660a5e62300b9f3584d",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "e39320901db241f2c2010d36aa606d66",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "62ae760628f14204770f488828fb4cd2",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "d055473112509a00d1b7b6181fc57801",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "d5f6a8c82e3d2300cd67addaf67f75b4",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f2af7356b46901e93821ee02970a8ac9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "35a917eb2e7950faee4916c23bce13bd",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "f2dc1097eb8abe8975ddc361318390f9",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "4278bf9a11cf0036498f1390fcb5e006",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "20226e58108ed0176a0c76a10eff4f47",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "46331505f5a1ec3e6e35b70ba792df0e",
+          "previsao": "AIR BAGS"
+        },
+        {
+          "id": "93082f2cc4a5f8984beb6d312d9cfec6",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "aa6ba0df7a5f6e766a8cb63653465078",
+          "previsao": "STEERING"
+        },
+        {
+          "id": "49bb2c5eb79fba2d5d7f287adfd1f952",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "8b84d559e8e2e3ffa5001a908a16501f",
+          "previsao": "ELECTRICAL SYSTEM"
+        },
+        {
+          "id": "ca884d7fab2fe358d814166312c199e9",
+          "previsao": "ENGINE"
+        },
+        {
+          "id": "13674451c9bc9ffcb3cf27a7f96fb8ff",
+          "previsao": "POWER TRAIN"
+        },
+        {
+          "id": "5c14fa913c6dce004520a58096f8be88",
+          "previsao": "ENGINE"
+        }
+      ],
+      "operacao": {
+        "ajuste_s": 16.86171804899641,
+        "inferencia_s": 0.023990826004592236
+      }
+    },
+    "llm": {
+      "previsoes": [
+        {
+          "id": "e1bb33cc280d19118b551fe59cb9698d",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 654,
+          "tokens_saida": 8,
+          "latencia_s": 7.924297382000077
+        },
+        {
+          "id": "492b2e3352b2280a6180afa293481471",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 688,
+          "tokens_saida": 11,
+          "latencia_s": 0.2117619479977293
+        },
+        {
+          "id": "8630d1305de5ca45f845a8a52691b154",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 793,
+          "tokens_saida": 11,
+          "latencia_s": 0.24458581699582282
+        },
+        {
+          "id": "f4b6eae117c8c35857814bad6bf5fad9",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 1024,
+          "tokens_saida": 8,
+          "latencia_s": 0.2637464689978515
+        },
+        {
+          "id": "bfbfc8337e239f17ea1637953b7f68aa",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 600,
+          "tokens_saida": 11,
+          "latencia_s": 0.19603837600152474
+        },
+        {
+          "id": "5fb8e130fd159fea9315df1ae937f073",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 802,
+          "tokens_saida": 7,
+          "latencia_s": 0.17995699199673254
+        },
+        {
+          "id": "a05cdd951fd77ed676694cb771c0dda6",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 670,
+          "tokens_saida": 7,
+          "latencia_s": 0.14566266300244024
+        },
+        {
+          "id": "92f907b7021ee0d1b7fd8fbebc7d0e6a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 668,
+          "tokens_saida": 8,
+          "latencia_s": 0.1576589830001467
+        },
+        {
+          "id": "0fe4a9708aa1c428ba4d55d0df198c8f",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 812,
+          "tokens_saida": 7,
+          "latencia_s": 0.18036782499984838
+        },
+        {
+          "id": "875f1b655bc014b0b3d3b5c3ab03244f",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 612,
+          "tokens_saida": 8,
+          "latencia_s": 0.14930123299564002
+        },
+        {
+          "id": "7475b060199014199965e0179c862868",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 604,
+          "tokens_saida": 8,
+          "latencia_s": 0.14716363399929833
+        },
+        {
+          "id": "51f62a4fae2f8592e6f2442e818e9578",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 738,
+          "tokens_saida": 8,
+          "latencia_s": 0.17955019799410366
+        },
+        {
+          "id": "f49d04e03f3d4313730a4ca72abf16ee",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 731,
+          "tokens_saida": 7,
+          "latencia_s": 0.16206104100274388
+        },
+        {
+          "id": "229aace76b341ae0208768cdb267a985",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 691,
+          "tokens_saida": 8,
+          "latencia_s": 0.16361506700195605
+        },
+        {
+          "id": "2b7eb30160851a38e5a8e1250c1f3151",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 1012,
+          "tokens_saida": 7,
+          "latencia_s": 0.24379595500067808
+        },
+        {
+          "id": "79c4e16a9c8bc7da7b64d0d4546c9703",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 623,
+          "tokens_saida": 7,
+          "latencia_s": 0.13589631899958476
+        },
+        {
+          "id": "bebd88b04d489abec29b9304823973c8",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 765,
+          "tokens_saida": 7,
+          "latencia_s": 0.17395653200219385
+        },
+        {
+          "id": "436325257f9bd31f3fde533558d525f7",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 702,
+          "tokens_saida": 7,
+          "latencia_s": 0.15171722900413442
+        },
+        {
+          "id": "38fb5ed7894fb5879c86e15ffbd9bfbe",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 623,
+          "tokens_saida": 10,
+          "latencia_s": 0.18275536700093653
+        },
+        {
+          "id": "ba6bbb3921086a9677bb1f66719b914d",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 659,
+          "tokens_saida": 10,
+          "latencia_s": 0.18739228599588387
+        },
+        {
+          "id": "cb2213494002440782c59e6d0f051729",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 676,
+          "tokens_saida": 8,
+          "latencia_s": 0.1606017400044948
+        },
+        {
+          "id": "dd351fc068f8ef22c0f1900f0cf8a55b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 773,
+          "tokens_saida": 8,
+          "latencia_s": 0.18794185599836055
+        },
+        {
+          "id": "5622f3ac1a2bc93bc864cc42734ffcd0",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 645,
+          "tokens_saida": 8,
+          "latencia_s": 0.15537066200340632
+        },
+        {
+          "id": "a513be87fd75f648fb77dfe95bbd98f6",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 754,
+          "tokens_saida": 7,
+          "latencia_s": 0.16837807500269264
+        },
+        {
+          "id": "772ec16fbc92ce467f38781bc21c3fb5",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 726,
+          "tokens_saida": 8,
+          "latencia_s": 0.1767152120009996
+        },
+        {
+          "id": "dca4b275c46cf3b642188f7a4b6719bd",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 626,
+          "tokens_saida": 7,
+          "latencia_s": 0.13408530799642904
+        },
+        {
+          "id": "d97074ba9067e687805245935d494b62",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 676,
+          "tokens_saida": 8,
+          "latencia_s": 0.16084939600114012
+        },
+        {
+          "id": "72b8c9aa19a387d5d8e7807c62729c49",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 633,
+          "tokens_saida": 7,
+          "latencia_s": 0.13460069199936697
+        },
+        {
+          "id": "5dc6ed6d7a57ecc5c74f4d87def40680",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 656,
+          "tokens_saida": 8,
+          "latencia_s": 0.15551117999712005
+        },
+        {
+          "id": "41aa9e55775095f136f5202f97ffaada",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 890,
+          "tokens_saida": 8,
+          "latencia_s": 0.23243160499987425
+        },
+        {
+          "id": "25ac129a21180b872b0fe2e1c886e817",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 631,
+          "tokens_saida": 7,
+          "latencia_s": 0.136736580003344
+        },
+        {
+          "id": "b7fead352452b7c34ad50ebddeee1266",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 692,
+          "tokens_saida": 11,
+          "latencia_s": 0.21151385799748823
+        },
+        {
+          "id": "446d99ea7ce7f62930fb220e7f268562",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 640,
+          "tokens_saida": 8,
+          "latencia_s": 0.15673796399642015
+        },
+        {
+          "id": "0cf5d3c9bd73a4a2a7789c4e78cbcc27",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 872,
+          "tokens_saida": 8,
+          "latencia_s": 0.21741195000504376
+        },
+        {
+          "id": "c042df1d9802108e41279f395330e3f1",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 606,
+          "tokens_saida": 7,
+          "latencia_s": 0.1318100379940006
+        },
+        {
+          "id": "4d17cfa9d6b76fd4fb9a88ad2d557c1c",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 749,
+          "tokens_saida": 8,
+          "latencia_s": 0.1787658620014554
+        },
+        {
+          "id": "31e9707aa02eb1ada8c72e4b3a38ccf2",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 651,
+          "tokens_saida": 11,
+          "latencia_s": 0.20073495500400895
+        },
+        {
+          "id": "a08aa3629f3b5056211eba0a91c6b590",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 690,
+          "tokens_saida": 8,
+          "latencia_s": 0.16480192500603152
+        },
+        {
+          "id": "d5e1fe9fc780d5040cff21d6b85691cc",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 687,
+          "tokens_saida": 7,
+          "latencia_s": 0.14910464599961415
+        },
+        {
+          "id": "05d049d1f0a49089626c7a2c78344a57",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 639,
+          "tokens_saida": 8,
+          "latencia_s": 0.1614964139953372
+        },
+        {
+          "id": "3522970231456dc5581f81d6fc928085",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 635,
+          "tokens_saida": 10,
+          "latencia_s": 0.19067808599356795
+        },
+        {
+          "id": "24420051c17f3adf564af3f6f4afbe1a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 820,
+          "tokens_saida": 8,
+          "latencia_s": 0.20361893399967812
+        },
+        {
+          "id": "189d0e27c32dd4636b1353ae7df15b07",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 649,
+          "tokens_saida": 7,
+          "latencia_s": 0.14455392800300615
+        },
+        {
+          "id": "d457a9dd62c5e79d19246b9c535d7570",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 731,
+          "tokens_saida": 8,
+          "latencia_s": 0.1821378820022801
+        },
+        {
+          "id": "bf0b565ba0732f1bc2d524905f9c3fe8",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 755,
+          "tokens_saida": 8,
+          "latencia_s": 0.1854413190012565
+        },
+        {
+          "id": "b5cec2e116de50440fb1b3ff8fa73edf",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 705,
+          "tokens_saida": 7,
+          "latencia_s": 0.1511468730022898
+        },
+        {
+          "id": "5a7788a1ddf3310eae403142246c150b",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 699,
+          "tokens_saida": 11,
+          "latencia_s": 0.21603613900515484
+        },
+        {
+          "id": "d01779272ae5e34d24ad4227d8a10d29",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 672,
+          "tokens_saida": 8,
+          "latencia_s": 0.15916653699969174
+        },
+        {
+          "id": "93e60fc18e8b3265d8b79203ec710c11",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 715,
+          "tokens_saida": 8,
+          "latencia_s": 0.16911709299893118
+        },
+        {
+          "id": "9f02f27cc9fcbf049bd21be9754eadf7",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 697,
+          "tokens_saida": 7,
+          "latencia_s": 0.15213210000365507
+        },
+        {
+          "id": "2c75189eb862c55a761136ccbcd69c8e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 686,
+          "tokens_saida": 7,
+          "latencia_s": 0.14503050199709833
+        },
+        {
+          "id": "7ea8337ed55d5b31ec2192b4a1d717c3",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 745,
+          "tokens_saida": 7,
+          "latencia_s": 0.16476852499909
+        },
+        {
+          "id": "48d4dc7f45ec9f8b1195bce469b1b591",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 669,
+          "tokens_saida": 8,
+          "latencia_s": 0.1575572200017632
+        },
+        {
+          "id": "30717053885746f0e594303c7f8cbc02",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 790,
+          "tokens_saida": 8,
+          "latencia_s": 0.19652420000056736
+        },
+        {
+          "id": "8130e7b18a327fd70a92e403d9f420bc",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 615,
+          "tokens_saida": 11,
+          "latencia_s": 0.19723725099902367
+        },
+        {
+          "id": "e42c5c77efaa95ee9b3d4d276495b9eb",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 797,
+          "tokens_saida": 7,
+          "latencia_s": 0.17861402899870882
+        },
+        {
+          "id": "1d3b2e353b4c9b846c82a004932c9b27",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 768,
+          "tokens_saida": 7,
+          "latencia_s": 0.1722573660008493
+        },
+        {
+          "id": "30d2e59266e3724a8a4cb295cfdb7997",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 679,
+          "tokens_saida": 10,
+          "latencia_s": 0.19329235699842684
+        },
+        {
+          "id": "ca7f26d88d68820efe1e79ea0f12749a",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 675,
+          "tokens_saida": 7,
+          "latencia_s": 0.14431928400153993
+        },
+        {
+          "id": "a8945ce96591931fa8cb3ec0090fce29",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 669,
+          "tokens_saida": 8,
+          "latencia_s": 0.157724849996157
+        },
+        {
+          "id": "6ec099972a61097f28996feb06c5b12b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 1006,
+          "tokens_saida": 8,
+          "latencia_s": 0.26264034600171726
+        },
+        {
+          "id": "e57bac27c364da9a584b9cea3bf8c446",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 691,
+          "tokens_saida": 8,
+          "latencia_s": 0.16912109300028533
+        },
+        {
+          "id": "4df3071c60b1bbcb3f639eeba67254bf",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 617,
+          "tokens_saida": 7,
+          "latencia_s": 0.13748655100062024
+        },
+        {
+          "id": "40f2f5d9053e896207d86c8491d86544",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 679,
+          "tokens_saida": 7,
+          "latencia_s": 0.14942009199876338
+        },
+        {
+          "id": "dbf011031641752c4a065f5f0011524e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 636,
+          "tokens_saida": 7,
+          "latencia_s": 0.1394599900013418
+        },
+        {
+          "id": "2f6ce7e4c3cf9c627787ec2f7a32ce82",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 695,
+          "tokens_saida": 7,
+          "latencia_s": 0.15391139300481882
+        },
+        {
+          "id": "3671e25b45e8f00ce246b42e5a3566c6",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 715,
+          "tokens_saida": 10,
+          "latencia_s": 0.20367751499725273
+        },
+        {
+          "id": "d1d05ec595f33fd72acb106beda6d717",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 705,
+          "tokens_saida": 8,
+          "latencia_s": 0.1672812119941227
+        },
+        {
+          "id": "0e57981b62b89dc1dc153afc67f0df22",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 755,
+          "tokens_saida": 8,
+          "latencia_s": 0.18555618899699766
+        },
+        {
+          "id": "c4fd979073ae600310803cfe3778b40c",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 646,
+          "tokens_saida": 7,
+          "latencia_s": 0.14111135299754096
+        },
+        {
+          "id": "18c23d857c5469add2dc899f7f91c6f0",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 841,
+          "tokens_saida": 7,
+          "latencia_s": 0.18936708500405075
+        },
+        {
+          "id": "62e3c4e738d4e4f7085b080b8b6e441c",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 814,
+          "tokens_saida": 7,
+          "latencia_s": 0.18611185899499105
+        },
+        {
+          "id": "da17f268ccfa6810c3ee63df98887707",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 685,
+          "tokens_saida": 11,
+          "latencia_s": 0.207633521000389
+        },
+        {
+          "id": "920860012dacef910cbb5485f35f404b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 763,
+          "tokens_saida": 8,
+          "latencia_s": 0.19044221499643754
+        },
+        {
+          "id": "449d68d45b771777b5f0aae95424c585",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 651,
+          "tokens_saida": 7,
+          "latencia_s": 0.1380874819951714
+        },
+        {
+          "id": "e4cae57d354a110f966645d276a10273",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 825,
+          "tokens_saida": 11,
+          "latencia_s": 0.249807731997862
+        },
+        {
+          "id": "7cffab570030fc18c234b9d0085f5eb9",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 757,
+          "tokens_saida": 8,
+          "latencia_s": 0.18478200399840716
+        },
+        {
+          "id": "09c8d7c654ad724f3d088b0641212682",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 656,
+          "tokens_saida": 8,
+          "latencia_s": 0.15617678000126034
+        },
+        {
+          "id": "1f1fdff3fa1252d86d06306ed7911d4e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 777,
+          "tokens_saida": 7,
+          "latencia_s": 0.17409633200441021
+        },
+        {
+          "id": "841649edb11b28ed1789670888d59d4d",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 703,
+          "tokens_saida": 11,
+          "latencia_s": 0.21535971500270534
+        },
+        {
+          "id": "0edbae2622b8fc79df6eae6bc6c15f97",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 782,
+          "tokens_saida": 10,
+          "latencia_s": 0.22195443300006445
+        },
+        {
+          "id": "abdcb67a2e409b60c75e2d09ce516562",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 688,
+          "tokens_saida": 8,
+          "latencia_s": 0.16470257000037236
+        },
+        {
+          "id": "01eb106ef90fbf18ea002ec8d12e469d",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 712,
+          "tokens_saida": 10,
+          "latencia_s": 0.20039364200056298
+        },
+        {
+          "id": "152e0e9d7efced7e3b20d6b874935dcf",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 680,
+          "tokens_saida": 7,
+          "latencia_s": 0.1480748290050542
+        },
+        {
+          "id": "537bf943be0d39a256496913f719e225",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 756,
+          "tokens_saida": 7,
+          "latencia_s": 0.17513626500294777
+        },
+        {
+          "id": "23de2a1dd2a3def440f2e84513263468",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 696,
+          "tokens_saida": 11,
+          "latencia_s": 0.2181581670010928
+        },
+        {
+          "id": "2ce68de4b5e775e94172fcd9642c1e8d",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 744,
+          "tokens_saida": 7,
+          "latencia_s": 0.1690098899998702
+        },
+        {
+          "id": "ef9ea5f2f98eabe4d44099bb3593ea92",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 726,
+          "tokens_saida": 8,
+          "latencia_s": 0.18570533500314923
+        },
+        {
+          "id": "5e6786d56295daed6d8f80a88db39d66",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 721,
+          "tokens_saida": 11,
+          "latencia_s": 0.21761909699853277
+        },
+        {
+          "id": "6a4bc8cd509156a27e1e8a9027f39bbd",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 667,
+          "tokens_saida": 7,
+          "latencia_s": 0.14239990700298222
+        },
+        {
+          "id": "07b5241c12d03fb84d7bfd353b0776bc",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 733,
+          "tokens_saida": 8,
+          "latencia_s": 0.17888115799723892
+        },
+        {
+          "id": "39d94b075d2fb474b1dcf3181138f237",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 828,
+          "tokens_saida": 8,
+          "latencia_s": 0.20170501300162869
+        },
+        {
+          "id": "37ea9e2c1ddbe3ed77334febad05d0ab",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 703,
+          "tokens_saida": 10,
+          "latencia_s": 0.20221747599862283
+        },
+        {
+          "id": "b5383ea933527e24df53cde19a1ce26e",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 659,
+          "tokens_saida": 8,
+          "latencia_s": 0.15608872799930396
+        },
+        {
+          "id": "c17d3487338f17182d2910aa52d5eeab",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 762,
+          "tokens_saida": 11,
+          "latencia_s": 0.23821264199796133
+        },
+        {
+          "id": "881176a983e706dd06c916c5fc2b2067",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 669,
+          "tokens_saida": 7,
+          "latencia_s": 0.14380568300111918
+        },
+        {
+          "id": "7df6421d1ec53f3f3bdbc5f81842f395",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 614,
+          "tokens_saida": 10,
+          "latencia_s": 0.1850996280045365
+        },
+        {
+          "id": "f3b4ef7ad31090c49c1d4d9778621064",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 660,
+          "tokens_saida": 8,
+          "latencia_s": 0.15681355800188612
+        },
+        {
+          "id": "17dd1ede3718ecf362a7083325a9a796",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 706,
+          "tokens_saida": 10,
+          "latencia_s": 0.2012554690008983
+        },
+        {
+          "id": "e32221d22dac445fdc64070f8ca7e637",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 609,
+          "tokens_saida": 8,
+          "latencia_s": 0.14820337099808967
+        },
+        {
+          "id": "e4bc01a7c5297974778030220e68366c",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 817,
+          "tokens_saida": 8,
+          "latencia_s": 0.19954528100060998
+        },
+        {
+          "id": "35dc9b4e41dfc3a9d4c24d7ca46b106b",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 774,
+          "tokens_saida": 8,
+          "latencia_s": 0.18827078500180505
+        },
+        {
+          "id": "838cfff12c8cd81a0333d592e4948c03",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 640,
+          "tokens_saida": 7,
+          "latencia_s": 0.14312430699646939
+        },
+        {
+          "id": "0dd1ab87a20a4446b6119fc48ffec338",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 610,
+          "tokens_saida": 8,
+          "latencia_s": 0.15020900200033793
+        },
+        {
+          "id": "c9d7405df37216e26e7efb993b5f47c7",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 991,
+          "tokens_saida": 11,
+          "latencia_s": 0.3088873099986813
+        },
+        {
+          "id": "30cb77178065d9e5ae21c090c3e318ab",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 714,
+          "tokens_saida": 8,
+          "latencia_s": 0.17621350899571553
+        },
+        {
+          "id": "ca97aa7b6d7418f49af20eb4b50d0d22",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 688,
+          "tokens_saida": 7,
+          "latencia_s": 0.15374577500188025
+        },
+        {
+          "id": "8a70bd8368b94fea3e31e152b8e94bdd",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 858,
+          "tokens_saida": 8,
+          "latencia_s": 0.22328173099958804
+        },
+        {
+          "id": "a208a87bb0a984fa8121f9ac0bbd7f95",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 733,
+          "tokens_saida": 8,
+          "latencia_s": 0.18449474399676546
+        },
+        {
+          "id": "49b6411c585a69b173a318c7643bbe44",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 852,
+          "tokens_saida": 7,
+          "latencia_s": 0.20245228400017368
+        },
+        {
+          "id": "8f609835a7d54af84993fad8878092a3",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 632,
+          "tokens_saida": 10,
+          "latencia_s": 0.18143116099963663
+        },
+        {
+          "id": "17663c0e61885a073e229bcdbd5b5819",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 635,
+          "tokens_saida": 8,
+          "latencia_s": 0.15173810200212756
+        },
+        {
+          "id": "374eb94c252ceac1f738f0936728de06",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 638,
+          "tokens_saida": 11,
+          "latencia_s": 0.20618707800167613
+        },
+        {
+          "id": "1d40efc5d74addb1b54bb584b22cc5f8",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 803,
+          "tokens_saida": 8,
+          "latencia_s": 0.19713612500345334
+        },
+        {
+          "id": "4d23b84085604b5a2789e3f88b4522bf",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 739,
+          "tokens_saida": 8,
+          "latencia_s": 0.18114875700121047
+        },
+        {
+          "id": "0daea7cbe82ea9c9935119214854b854",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 824,
+          "tokens_saida": 7,
+          "latencia_s": 0.18658389699703548
+        },
+        {
+          "id": "6a1204f29ed8e18a733c334609c00de6",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 617,
+          "tokens_saida": 8,
+          "latencia_s": 0.14827683600015007
+        },
+        {
+          "id": "fc74eda32c4c83f076e3b9556e123b4f",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 634,
+          "tokens_saida": 8,
+          "latencia_s": 0.15264827400096692
+        },
+        {
+          "id": "5698e7958b116a8ee771fbb63fe4dbcb",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 864,
+          "tokens_saida": 8,
+          "latencia_s": 0.2168216969948844
+        },
+        {
+          "id": "9d975231a286ef466d9a9f0aeb7784f2",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 629,
+          "tokens_saida": 8,
+          "latencia_s": 0.15194359299493954
+        },
+        {
+          "id": "f253e537c58093cd23d7327c26644347",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 700,
+          "tokens_saida": 8,
+          "latencia_s": 0.1668388030011556
+        },
+        {
+          "id": "3f2b664ad90d50eb6fb2f014f2e69639",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 699,
+          "tokens_saida": 8,
+          "latencia_s": 0.1662079889938468
+        },
+        {
+          "id": "2a9ee14f050883ba08536b49e541441d",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 626,
+          "tokens_saida": 8,
+          "latencia_s": 0.15075376800086815
+        },
+        {
+          "id": "ba5a11ff740cd9c840125d93796b109e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 777,
+          "tokens_saida": 7,
+          "latencia_s": 0.17255555599695072
+        },
+        {
+          "id": "6cb0d5c31043db896fca0511c8bce430",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 765,
+          "tokens_saida": 8,
+          "latencia_s": 0.18800816200382542
+        },
+        {
+          "id": "9274c633f75e3820c985fcc62cb32e7a",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 698,
+          "tokens_saida": 7,
+          "latencia_s": 0.15036676700401586
+        },
+        {
+          "id": "862186facc4ef1ecd48066b366242f06",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 797,
+          "tokens_saida": 7,
+          "latencia_s": 0.18180498700530734
+        },
+        {
+          "id": "fbd6a275385fd5a0958bc5f41634df51",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 672,
+          "tokens_saida": 7,
+          "latencia_s": 0.14638998399459524
+        },
+        {
+          "id": "30d832cb466575cc27383d19936948fc",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 727,
+          "tokens_saida": 7,
+          "latencia_s": 0.16898409299756167
+        },
+        {
+          "id": "477e77ff78d48dadd9aa509128e01dc5",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 609,
+          "tokens_saida": 10,
+          "latencia_s": 0.18386355400434695
+        },
+        {
+          "id": "0a3cf31ac16ac0ec3fcee3d534dd5fdb",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 745,
+          "tokens_saida": 7,
+          "latencia_s": 0.16802451299736276
+        },
+        {
+          "id": "d01edcffcf91a55092f3a931c5de20d4",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 762,
+          "tokens_saida": 11,
+          "latencia_s": 0.24133384699962335
+        },
+        {
+          "id": "75098c687e6686d6e3d2046acdd2fa88",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 681,
+          "tokens_saida": 8,
+          "latencia_s": 0.16238893300032942
+        },
+        {
+          "id": "09d73225c361e71853d88f3a9ab80c8c",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 765,
+          "tokens_saida": 8,
+          "latencia_s": 0.1885472620051587
+        },
+        {
+          "id": "3000175008b8faf00b1381d1305afe49",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 732,
+          "tokens_saida": 7,
+          "latencia_s": 0.16353419699589722
+        },
+        {
+          "id": "bdb98f16cb8e2b9db7e68e9aafae99c8",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 623,
+          "tokens_saida": 7,
+          "latencia_s": 0.13620836500194855
+        },
+        {
+          "id": "620bc403fc3e6dd65b0bbb05e274ca3d",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 686,
+          "tokens_saida": 7,
+          "latencia_s": 0.150394709999091
+        },
+        {
+          "id": "eb9f15acf0c02aeca4530e8b1757a01a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 754,
+          "tokens_saida": 8,
+          "latencia_s": 0.18177938000007998
+        },
+        {
+          "id": "f90e438ddd02ca491e3a00a0b97711ed",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 641,
+          "tokens_saida": 8,
+          "latencia_s": 0.15367937599512516
+        },
+        {
+          "id": "02d0d31c66c9512a2ad6a60a08c31cf1",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 672,
+          "tokens_saida": 7,
+          "latencia_s": 0.1440465440027765
+        },
+        {
+          "id": "5ac830c4a2ad7812621a63a22c427d8e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 671,
+          "tokens_saida": 7,
+          "latencia_s": 0.14583614499861142
+        },
+        {
+          "id": "d6e2b53123ed382b91838a596cf2ff24",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 710,
+          "tokens_saida": 8,
+          "latencia_s": 0.16656819799391087
+        },
+        {
+          "id": "2194871ed8aefe06cdb57c2a2fbc644a",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 610,
+          "tokens_saida": 7,
+          "latencia_s": 0.13183291900350014
+        },
+        {
+          "id": "683c7839d6df656a94188c3f2f4aa80d",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 722,
+          "tokens_saida": 11,
+          "latencia_s": 0.22631199400348123
+        },
+        {
+          "id": "219da64df55088dc5d3898ef9ffc6310",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 670,
+          "tokens_saida": 8,
+          "latencia_s": 0.15729686700069578
+        },
+        {
+          "id": "4e53da601db16b1c003679a5a088123c",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 603,
+          "tokens_saida": 7,
+          "latencia_s": 0.1551269970004796
+        },
+        {
+          "id": "b7f093e119ca73884b10e15a5d593f94",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 883,
+          "tokens_saida": 7,
+          "latencia_s": 0.2121068810010911
+        },
+        {
+          "id": "4e65f4e0190cc7c047c1fc0b32baecd8",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 694,
+          "tokens_saida": 11,
+          "latencia_s": 0.21321119599451777
+        },
+        {
+          "id": "8e27430bec8bc7e0dc243ecf2ae58d2a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 735,
+          "tokens_saida": 8,
+          "latencia_s": 0.17784609199588886
+        },
+        {
+          "id": "178218fdef3257c8ea183b6b328c345b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 701,
+          "tokens_saida": 8,
+          "latencia_s": 0.1670258290032507
+        },
+        {
+          "id": "8f523d8c1d0ea11783effaf53580212d",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 635,
+          "tokens_saida": 10,
+          "latencia_s": 0.1861727100040298
+        },
+        {
+          "id": "215c3ba51f9fb2a5dccea68783e200ca",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 603,
+          "tokens_saida": 8,
+          "latencia_s": 0.15198873899498722
+        },
+        {
+          "id": "c4da466c6e2010a2210d070458a960f4",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 813,
+          "tokens_saida": 8,
+          "latencia_s": 0.20160230200417573
+        },
+        {
+          "id": "6f649bf25b690d49cb91d42d1dc018bd",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 649,
+          "tokens_saida": 10,
+          "latencia_s": 0.1905555949997506
+        },
+        {
+          "id": "bb5b039d03f315d6afc5ce23d57560ad",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 665,
+          "tokens_saida": 10,
+          "latencia_s": 0.194716708996566
+        },
+        {
+          "id": "c6646f265fe9257f9fb379490ad0701e",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 771,
+          "tokens_saida": 8,
+          "latencia_s": 0.1903583230014192
+        },
+        {
+          "id": "7c210eeb0358662e986554e33f92f8f4",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 1058,
+          "tokens_saida": 7,
+          "latencia_s": 0.2617735009989701
+        },
+        {
+          "id": "179b1dc43c65365e90724a78e99b30e1",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 729,
+          "tokens_saida": 8,
+          "latencia_s": 0.18115965399920242
+        },
+        {
+          "id": "65442ea4c9380f4080d8ae3fc6073314",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 682,
+          "tokens_saida": 8,
+          "latencia_s": 0.16261322100035613
+        },
+        {
+          "id": "82dc5f585e013ede5d7962e9525fb813",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 783,
+          "tokens_saida": 7,
+          "latencia_s": 0.18365853700379375
+        },
+        {
+          "id": "2ebb21d4d6d5de7fa9ddf44a00e2a090",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 631,
+          "tokens_saida": 8,
+          "latencia_s": 0.15604833899851656
+        },
+        {
+          "id": "1a35a5ee916cdd5b9bb3c46eb22ea17d",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 797,
+          "tokens_saida": 7,
+          "latencia_s": 0.17984574399451958
+        },
+        {
+          "id": "14a04c6773c8b1c3462c7cd90f89b26c",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 640,
+          "tokens_saida": 11,
+          "latencia_s": 0.20216201699804515
+        },
+        {
+          "id": "a924e6ce4584f3e7f406e0995955e28e",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 716,
+          "tokens_saida": 8,
+          "latencia_s": 0.167830694001168
+        },
+        {
+          "id": "8bdfc2f1cd696fbad53b966464eab5fe",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 686,
+          "tokens_saida": 10,
+          "latencia_s": 0.19170894799754024
+        },
+        {
+          "id": "23dac4280b8a915080887524b597ff37",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 688,
+          "tokens_saida": 10,
+          "latencia_s": 0.19426633300463436
+        },
+        {
+          "id": "58cb9537c3ad1b931510a79b4f57616f",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 761,
+          "tokens_saida": 8,
+          "latencia_s": 0.18806351600505877
+        },
+        {
+          "id": "48d88756c47d769fb7e380a5cf495c9c",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 619,
+          "tokens_saida": 7,
+          "latencia_s": 0.13290853099897504
+        },
+        {
+          "id": "711bc42eea8f6b282996352348c79fe0",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 722,
+          "tokens_saida": 7,
+          "latencia_s": 0.1630799010017654
+        },
+        {
+          "id": "43cd574ce54b1580adf008e1f2e44676",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 631,
+          "tokens_saida": 10,
+          "latencia_s": 0.18500621400016826
+        },
+        {
+          "id": "f11d92883d22e9fc2eb0aef3a6a74d15",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 756,
+          "tokens_saida": 10,
+          "latencia_s": 0.21628075199987506
+        },
+        {
+          "id": "87d939ebcb0a56d3f99629fe37929e1a",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 752,
+          "tokens_saida": 11,
+          "latencia_s": 0.23165039999730652
+        },
+        {
+          "id": "baf38136c66304eb1c760cca28e366de",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 665,
+          "tokens_saida": 7,
+          "latencia_s": 0.1482426519942237
+        },
+        {
+          "id": "e256f9467502cfae89891ab9648c555b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 718,
+          "tokens_saida": 8,
+          "latencia_s": 0.18377848000091035
+        },
+        {
+          "id": "83d4e85a03c58a27bd60b8d90036670a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 776,
+          "tokens_saida": 8,
+          "latencia_s": 0.19539079099922674
+        },
+        {
+          "id": "f1bd199ff181be70926b0ce1fd72a998",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 706,
+          "tokens_saida": 7,
+          "latencia_s": 0.15699398199649295
+        },
+        {
+          "id": "53e372c3513dee39ec546c8834cc2be1",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 700,
+          "tokens_saida": 8,
+          "latencia_s": 0.17044804699980887
+        },
+        {
+          "id": "7642938e14bee78bf090499e7d5426ab",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 792,
+          "tokens_saida": 8,
+          "latencia_s": 0.19472287799726473
+        },
+        {
+          "id": "2ce269e574fc49860b594711c2a3deb8",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 758,
+          "tokens_saida": 7,
+          "latencia_s": 0.16878350300248712
+        },
+        {
+          "id": "4923eeb02130c107f494f8929edfc596",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 709,
+          "tokens_saida": 11,
+          "latencia_s": 0.21677571800682927
+        },
+        {
+          "id": "7d200b6363b7a29e80778a0607c87a57",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 689,
+          "tokens_saida": 7,
+          "latencia_s": 0.14857809399836697
+        },
+        {
+          "id": "813b7f38a8da30ab9f185662dbe2ca5e",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 687,
+          "tokens_saida": 8,
+          "latencia_s": 0.167157596006291
+        },
+        {
+          "id": "aa35ac1e82b843eff234d1d1362abfed",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 646,
+          "tokens_saida": 11,
+          "latencia_s": 0.20071045200165827
+        },
+        {
+          "id": "363d1b122a97885b9d564fc5756d239f",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 632,
+          "tokens_saida": 11,
+          "latencia_s": 0.19733613700373098
+        },
+        {
+          "id": "0d3792963c8fc8f7f33f98b659f0c468",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 615,
+          "tokens_saida": 8,
+          "latencia_s": 0.1490865349987871
+        },
+        {
+          "id": "f87ceb08d3d82892a6b60ef8816146b6",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 690,
+          "tokens_saida": 7,
+          "latencia_s": 0.15193051100504817
+        },
+        {
+          "id": "b56fe65687443deadbf8ce63d6ec17d5",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 819,
+          "tokens_saida": 8,
+          "latencia_s": 0.20308962299895938
+        },
+        {
+          "id": "0eead67f2ba1781d26c81a3cf324cd26",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 698,
+          "tokens_saida": 8,
+          "latencia_s": 0.1655155249973177
+        },
+        {
+          "id": "9d05e51a4737c6481b1800f37dcc9c7d",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 791,
+          "tokens_saida": 8,
+          "latencia_s": 0.19572138000512496
+        },
+        {
+          "id": "79200b085da2f41da1e7433c0f613aff",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 651,
+          "tokens_saida": 10,
+          "latencia_s": 0.18732870899839327
+        },
+        {
+          "id": "7b872248f9fbf6a8f3b2191d1d04c3c7",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 715,
+          "tokens_saida": 7,
+          "latencia_s": 0.15226136600540485
+        },
+        {
+          "id": "0b3a57b05afffa0128e7e75e62e78f13",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 821,
+          "tokens_saida": 8,
+          "latencia_s": 0.20229706700047245
+        },
+        {
+          "id": "c53f002e18d06dc917a258c4af41bcfd",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 731,
+          "tokens_saida": 7,
+          "latencia_s": 0.1657664599988493
+        },
+        {
+          "id": "07054a71148de228ca841647d1c7d6c8",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 869,
+          "tokens_saida": 7,
+          "latencia_s": 0.20012687500275206
+        },
+        {
+          "id": "25826bdba92990586d3b9b595bc7607f",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 751,
+          "tokens_saida": 8,
+          "latencia_s": 0.18981805399380391
+        },
+        {
+          "id": "c352aacd29ff1580d5a74f2a0c698bc2",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 713,
+          "tokens_saida": 8,
+          "latencia_s": 0.17508700100006536
+        },
+        {
+          "id": "a9face634a3409ee2123f19db9ee390a",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 618,
+          "tokens_saida": 7,
+          "latencia_s": 0.13937115500448272
+        },
+        {
+          "id": "5efa7adefebf0a6d64f5331527aaf2aa",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 849,
+          "tokens_saida": 7,
+          "latencia_s": 0.20451644000422675
+        },
+        {
+          "id": "894f5a97aa96990839874d4f0145eb96",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 624,
+          "tokens_saida": 8,
+          "latencia_s": 0.1561813309963327
+        },
+        {
+          "id": "de11612ece90bb815722f8f7d5e0a279",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 1055,
+          "tokens_saida": 7,
+          "latencia_s": 0.2624719619998359
+        },
+        {
+          "id": "a711f1ec5ed54340e159d9de5df8d42e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 674,
+          "tokens_saida": 7,
+          "latencia_s": 0.14552187999652233
+        },
+        {
+          "id": "42f5e659db920a73e0280b757e1e08ae",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 753,
+          "tokens_saida": 7,
+          "latencia_s": 0.16962201600108529
+        },
+        {
+          "id": "21f34447832c6530ffffa0400fb8216f",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 742,
+          "tokens_saida": 7,
+          "latencia_s": 0.16442082499997923
+        },
+        {
+          "id": "4da88acff02fca9f69bf7a7616523ad0",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 707,
+          "tokens_saida": 11,
+          "latencia_s": 0.21357945799536537
+        },
+        {
+          "id": "ac9e123a1999d2c3e809618df3706cfb",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 627,
+          "tokens_saida": 7,
+          "latencia_s": 0.13544177199946716
+        },
+        {
+          "id": "ee5e6ce8f03ad53ad6e3f83214a8a66b",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 616,
+          "tokens_saida": 8,
+          "latencia_s": 0.14977343699865742
+        },
+        {
+          "id": "094629aa19bb690a946f56ae39ff7d8f",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 705,
+          "tokens_saida": 10,
+          "latencia_s": 0.19809731900022598
+        },
+        {
+          "id": "aea07ee1d22c7304de30e09a0ab6defa",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 741,
+          "tokens_saida": 7,
+          "latencia_s": 0.16303154100023676
+        },
+        {
+          "id": "9856c15cc8f00390cfdedc7df13c2b30",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 670,
+          "tokens_saida": 8,
+          "latencia_s": 0.16041029799816897
+        },
+        {
+          "id": "3e09c52e7dc2d5f1f3e1b5351c26d6be",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 659,
+          "tokens_saida": 8,
+          "latencia_s": 0.15960129699669778
+        },
+        {
+          "id": "220c4ac26c24d82756888a926f54dc65",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 770,
+          "tokens_saida": 7,
+          "latencia_s": 0.1733036399964476
+        },
+        {
+          "id": "50b406ba98baec62de31e0963a08d74d",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 682,
+          "tokens_saida": 11,
+          "latencia_s": 0.20734592899680138
+        },
+        {
+          "id": "1c0a3bde04a7fcbbf40126b339ccbe21",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 623,
+          "tokens_saida": 7,
+          "latencia_s": 0.1363545830026851
+        },
+        {
+          "id": "9cfdd124a6fc084c304693f0f8327792",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 1058,
+          "tokens_saida": 8,
+          "latencia_s": 0.2750235200001043
+        },
+        {
+          "id": "ef2c5ab648348b069340411414f767a6",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 768,
+          "tokens_saida": 8,
+          "latencia_s": 0.19016193700372241
+        },
+        {
+          "id": "13d65d06e3f4262740a79134f278aab4",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 693,
+          "tokens_saida": 8,
+          "latencia_s": 0.16347529500490054
+        },
+        {
+          "id": "ed1da4a3ead929a64af2cc18bbfcee88",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 632,
+          "tokens_saida": 7,
+          "latencia_s": 0.13905717799934791
+        },
+        {
+          "id": "80d8091a4c55b95ac85fe660971eb912",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 722,
+          "tokens_saida": 8,
+          "latencia_s": 0.1833063179947203
+        },
+        {
+          "id": "cec30adf7695f1920dfeb5716af408b8",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 1015,
+          "tokens_saida": 10,
+          "latencia_s": 0.3001870020016213
+        },
+        {
+          "id": "82c744b216ff345b4c8a89c11be6e9ac",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 686,
+          "tokens_saida": 10,
+          "latencia_s": 0.20055151500127977
+        },
+        {
+          "id": "ce667df6bfa5d3c869f3c279ac4adb71",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 641,
+          "tokens_saida": 8,
+          "latencia_s": 0.15491377499711234
+        },
+        {
+          "id": "c8fabe60e63e6dd69142b19511d3c8fa",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 785,
+          "tokens_saida": 8,
+          "latencia_s": 0.192296068998985
+        },
+        {
+          "id": "319e95059c3ac8f88e682302f66b55db",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 621,
+          "tokens_saida": 7,
+          "latencia_s": 0.1339317599995411
+        },
+        {
+          "id": "9342e47a518dc8e80e88834d451c72fd",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 940,
+          "tokens_saida": 11,
+          "latencia_s": 0.28572856199753005
+        },
+        {
+          "id": "24541260867cba9b077d494c75179e12",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 687,
+          "tokens_saida": 7,
+          "latencia_s": 0.15348989400081336
+        },
+        {
+          "id": "4946e3b0f99faf8babab46c2e380de1f",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 624,
+          "tokens_saida": 8,
+          "latencia_s": 0.152457432996016
+        },
+        {
+          "id": "fd6e09c5615a007132bc1cc6ae8d5d5c",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 789,
+          "tokens_saida": 8,
+          "latencia_s": 0.1940155239935848
+        },
+        {
+          "id": "a8a8d374ece8b040bfa25e7637ae3c3b",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 1021,
+          "tokens_saida": 7,
+          "latencia_s": 0.24872878799942555
+        },
+        {
+          "id": "a7cc8a454f6391442b93e08e30bf2595",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 705,
+          "tokens_saida": 11,
+          "latencia_s": 0.21479135000117822
+        },
+        {
+          "id": "8cf5927f7c6a388525c4156ac7e42912",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 987,
+          "tokens_saida": 11,
+          "latencia_s": 0.3022237129989662
+        },
+        {
+          "id": "06a1988aa1772db2043c7e5fa5e5d1fb",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 716,
+          "tokens_saida": 8,
+          "latencia_s": 0.16907960999378702
+        },
+        {
+          "id": "3407cb368c8813a266519b5d303478d8",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 623,
+          "tokens_saida": 8,
+          "latencia_s": 0.15056066800025292
+        },
+        {
+          "id": "4b66f98c288e6a2039fba044814a9484",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 939,
+          "tokens_saida": 7,
+          "latencia_s": 0.2253513500036206
+        },
+        {
+          "id": "c2a6016a261b1d1e59a0fcc182639336",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 724,
+          "tokens_saida": 11,
+          "latencia_s": 0.2261337129966705
+        },
+        {
+          "id": "43ef6152d50a5e8582aea2c603312656",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 762,
+          "tokens_saida": 11,
+          "latencia_s": 0.23722495899710339
+        },
+        {
+          "id": "1143d3a506e6dc56b12dd7c991799ed6",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 667,
+          "tokens_saida": 8,
+          "latencia_s": 0.15846993799641496
+        },
+        {
+          "id": "7203fbae321d0c0eb0737b57058eed07",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 790,
+          "tokens_saida": 7,
+          "latencia_s": 0.18464196900458774
+        },
+        {
+          "id": "14fb45d0809fa9648808bf066072aa1b",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 640,
+          "tokens_saida": 7,
+          "latencia_s": 0.14429335499880835
+        },
+        {
+          "id": "9340a7a0bae07f437b6dfdf485255713",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 1249,
+          "tokens_saida": 7,
+          "latencia_s": 0.3241922970046289
+        },
+        {
+          "id": "dcbb493505f2d4dfe3f3d06543ec9e40",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 625,
+          "tokens_saida": 7,
+          "latencia_s": 0.30960284000320826
+        },
+        {
+          "id": "a398e7f6298df4b96b296b81d560d51f",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 734,
+          "tokens_saida": 7,
+          "latencia_s": 0.16440626999974484
+        },
+        {
+          "id": "414ef101ee8ab59bf5fa9d57076105cf",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 687,
+          "tokens_saida": 10,
+          "latencia_s": 0.1953740699973423
+        },
+        {
+          "id": "b6d01449f6e6af15444942a03e85df25",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 747,
+          "tokens_saida": 7,
+          "latencia_s": 0.16488563099846942
+        },
+        {
+          "id": "948f0d93492b577d535949a7b18b117d",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 601,
+          "tokens_saida": 7,
+          "latencia_s": 0.14380938399699517
+        },
+        {
+          "id": "ee8a76db041363dad325ed9bd8b12b9e",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 744,
+          "tokens_saida": 7,
+          "latencia_s": 0.16594497299956856
+        },
+        {
+          "id": "ba62dee4221b5d66989f484cc53661ca",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 688,
+          "tokens_saida": 7,
+          "latencia_s": 0.15041056100017158
+        },
+        {
+          "id": "92211331e2179dcd4e8083794316e64b",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 685,
+          "tokens_saida": 11,
+          "latencia_s": 0.21537084999727085
+        },
+        {
+          "id": "cd2fd9f10b533e9995b6e72d3f45e7aa",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 649,
+          "tokens_saida": 7,
+          "latencia_s": 0.1516369719975046
+        },
+        {
+          "id": "b20f2c57755f48ca1aa693fd7b949637",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 840,
+          "tokens_saida": 8,
+          "latencia_s": 0.21029124799679266
+        },
+        {
+          "id": "0d03467b86584c1645291c045d555bd9",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 742,
+          "tokens_saida": 8,
+          "latencia_s": 0.18963916699431138
+        },
+        {
+          "id": "96e3091d866954b13c6ee003bceaa4d5",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 725,
+          "tokens_saida": 8,
+          "latencia_s": 0.18061879099695943
+        },
+        {
+          "id": "cf5131e6c9a8481b0e407afa31fb1735",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 703,
+          "tokens_saida": 7,
+          "latencia_s": 0.15553705399361206
+        },
+        {
+          "id": "38e176ec1f157b5152c2e2ed1cf6d991",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 736,
+          "tokens_saida": 11,
+          "latencia_s": 0.23019556800136343
+        },
+        {
+          "id": "832903198f936cb45aa81fabafc4ccc0",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 773,
+          "tokens_saida": 8,
+          "latencia_s": 0.20245572199928574
+        },
+        {
+          "id": "fbc01bbe3fed7988451ff4280bea40e5",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 673,
+          "tokens_saida": 7,
+          "latencia_s": 0.1471675580032752
+        },
+        {
+          "id": "8de2cc069baef9582fe21f75e6660b44",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 714,
+          "tokens_saida": 11,
+          "latencia_s": 0.21922668399929535
+        },
+        {
+          "id": "d9c54f34c66d14632eda4e618eb768de",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 704,
+          "tokens_saida": 7,
+          "latencia_s": 0.15176652800437296
+        },
+        {
+          "id": "06b5bb512b5ea224df8a2c48038d1acf",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 689,
+          "tokens_saida": 7,
+          "latencia_s": 0.15623221200075932
+        },
+        {
+          "id": "2f74e0f3f484371f2ebcfa66b9139609",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 643,
+          "tokens_saida": 7,
+          "latencia_s": 0.1473034890004783
+        },
+        {
+          "id": "91d9318c33819f42cb313965b51591fc",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 657,
+          "tokens_saida": 8,
+          "latencia_s": 0.1638177499989979
+        },
+        {
+          "id": "77c1d23c8c365be0f3fe65d59e46b226",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 667,
+          "tokens_saida": 11,
+          "latencia_s": 0.21306706099858275
+        },
+        {
+          "id": "647e51ef8815bc8872503d97fc03764a",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 738,
+          "tokens_saida": 8,
+          "latencia_s": 0.18858850600372534
+        },
+        {
+          "id": "084168c187c3002f2ad6dbcea8166f15",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 607,
+          "tokens_saida": 8,
+          "latencia_s": 0.15303917200071737
+        },
+        {
+          "id": "1ddf25235c1ee98a0f622fe503333396",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 734,
+          "tokens_saida": 8,
+          "latencia_s": 0.18546011699800147
+        },
+        {
+          "id": "079ebacde4315e188acda6d3857f44c3",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 674,
+          "tokens_saida": 8,
+          "latencia_s": 0.16229520799970487
+        },
+        {
+          "id": "d221e44f999c7d675609cc3823961e93",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 678,
+          "tokens_saida": 7,
+          "latencia_s": 0.14754019400425022
+        },
+        {
+          "id": "08198d13361680c994b39fae9165e9b9",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 696,
+          "tokens_saida": 10,
+          "latencia_s": 0.2014617650056607
+        },
+        {
+          "id": "e64dca86efdff1d0de8a84eea35465d7",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 612,
+          "tokens_saida": 7,
+          "latencia_s": 0.13333405499724904
+        },
+        {
+          "id": "208421c4465164ed49d8e643a822aa21",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 762,
+          "tokens_saida": 7,
+          "latencia_s": 0.17085332900023786
+        },
+        {
+          "id": "aea946f259a94e46e2516a50ad632d5a",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 714,
+          "tokens_saida": 7,
+          "latencia_s": 0.15281701600179076
+        },
+        {
+          "id": "a31351b9f17606129a3ccd15da926c76",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 822,
+          "tokens_saida": 7,
+          "latencia_s": 0.18795996599510545
+        },
+        {
+          "id": "9ecc96d248d251825b4464935cd02947",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 687,
+          "tokens_saida": 11,
+          "latencia_s": 0.20940206299565034
+        },
+        {
+          "id": "6e1f9d83bf6116ff60cf8af0dc1f5521",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 615,
+          "tokens_saida": 8,
+          "latencia_s": 0.15136877199984156
+        },
+        {
+          "id": "21b754df7f76ba2a4a71984f4c89dfd2",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 635,
+          "tokens_saida": 8,
+          "latencia_s": 0.15361235899763415
+        },
+        {
+          "id": "6080c8e98813dcd83c6b1247ec26f048",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 656,
+          "tokens_saida": 7,
+          "latencia_s": 0.14146152199828066
+        },
+        {
+          "id": "3e0935208a5b8f15981d42006a6aca2a",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 707,
+          "tokens_saida": 8,
+          "latencia_s": 0.17007097500027157
+        },
+        {
+          "id": "683bfdf43c0cacc5a5f3384f9272adf3",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 763,
+          "tokens_saida": 7,
+          "latencia_s": 0.17237888900126563
+        },
+        {
+          "id": "393496badfe599834ad0091107885574",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 710,
+          "tokens_saida": 8,
+          "latencia_s": 0.16894102199876215
+        },
+        {
+          "id": "c684f55c72ba390d3079cf9e3f4eed5a",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 642,
+          "tokens_saida": 10,
+          "latencia_s": 0.18625913400319405
+        },
+        {
+          "id": "e1df3f210afa3562143890aca670e842",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 728,
+          "tokens_saida": 8,
+          "latencia_s": 0.18123883799853502
+        },
+        {
+          "id": "b8fca6688afa6612549bbcb7da138350",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 610,
+          "tokens_saida": 7,
+          "latencia_s": 0.13680836699495558
+        },
+        {
+          "id": "aab74ad5a4edf3c0b338de0096cd2cf6",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 698,
+          "tokens_saida": 10,
+          "latencia_s": 0.20111539700155845
+        },
+        {
+          "id": "c78181b9feecb660a5e62300b9f3584d",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 630,
+          "tokens_saida": 11,
+          "latencia_s": 0.20603920800203923
+        },
+        {
+          "id": "e39320901db241f2c2010d36aa606d66",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 662,
+          "tokens_saida": 8,
+          "latencia_s": 0.16314890200010268
+        },
+        {
+          "id": "62ae760628f14204770f488828fb4cd2",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 824,
+          "tokens_saida": 8,
+          "latencia_s": 0.20702951000566827
+        },
+        {
+          "id": "d055473112509a00d1b7b6181fc57801",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 605,
+          "tokens_saida": 8,
+          "latencia_s": 0.14898897599778138
+        },
+        {
+          "id": "d5f6a8c82e3d2300cd67addaf67f75b4",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 665,
+          "tokens_saida": 7,
+          "latencia_s": 0.14240238099591807
+        },
+        {
+          "id": "f2af7356b46901e93821ee02970a8ac9",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 704,
+          "tokens_saida": 7,
+          "latencia_s": 0.15284641600010218
+        },
+        {
+          "id": "35a917eb2e7950faee4916c23bce13bd",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 659,
+          "tokens_saida": 7,
+          "latencia_s": 0.14073123099660734
+        },
+        {
+          "id": "f2dc1097eb8abe8975ddc361318390f9",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 734,
+          "tokens_saida": 11,
+          "latencia_s": 0.22672141500515863
+        },
+        {
+          "id": "4278bf9a11cf0036498f1390fcb5e006",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 824,
+          "tokens_saida": 10,
+          "latencia_s": 0.2334816279981169
+        },
+        {
+          "id": "20226e58108ed0176a0c76a10eff4f47",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 624,
+          "tokens_saida": 8,
+          "latencia_s": 0.15133639800478704
+        },
+        {
+          "id": "46331505f5a1ec3e6e35b70ba792df0e",
+          "previsao": "AIR BAGS",
+          "falha": null,
+          "tokens_entrada": 786,
+          "tokens_saida": 10,
+          "latencia_s": 0.22620234100031666
+        },
+        {
+          "id": "93082f2cc4a5f8984beb6d312d9cfec6",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 702,
+          "tokens_saida": 11,
+          "latencia_s": 0.2160982569985208
+        },
+        {
+          "id": "aa6ba0df7a5f6e766a8cb63653465078",
+          "previsao": "STEERING",
+          "falha": null,
+          "tokens_entrada": 618,
+          "tokens_saida": 8,
+          "latencia_s": 0.15137786899867933
+        },
+        {
+          "id": "49bb2c5eb79fba2d5d7f287adfd1f952",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 737,
+          "tokens_saida": 8,
+          "latencia_s": 0.1778912540030433
+        },
+        {
+          "id": "8b84d559e8e2e3ffa5001a908a16501f",
+          "previsao": "ELECTRICAL SYSTEM",
+          "falha": null,
+          "tokens_entrada": 735,
+          "tokens_saida": 11,
+          "latencia_s": 0.2253880299977027
+        },
+        {
+          "id": "ca884d7fab2fe358d814166312c199e9",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 668,
+          "tokens_saida": 7,
+          "latencia_s": 0.1423183200022322
+        },
+        {
+          "id": "13674451c9bc9ffcb3cf27a7f96fb8ff",
+          "previsao": "POWER TRAIN",
+          "falha": null,
+          "tokens_entrada": 953,
+          "tokens_saida": 8,
+          "latencia_s": 0.23803304100147216
+        },
+        {
+          "id": "5c14fa913c6dce004520a58096f8be88",
+          "previsao": "ENGINE",
+          "falha": null,
+          "tokens_entrada": 818,
+          "tokens_saida": 7,
+          "latencia_s": 0.18523328800074523
+        }
+      ],
+      "operacao": {
+        "inferencia_s": 61.861983189955936,
+        "mediana_s": 0.17459166650223779,
+        "p90_s": 0.22328173099958804,
+        "tokens_entrada": 215698,
+        "tokens_saida": 2465,
+        "casos_com_tokens_entrada": 300,
+        "casos_com_tokens_saida": 300,
+        "falhas": {}
+      }
+    }
+  }
+}
