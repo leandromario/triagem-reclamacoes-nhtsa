@@ -116,6 +116,7 @@ def build(output: Path, source: dict, classical: dict, pilot: dict, manifest: di
     ordered = sorted(METHODS, key=lambda name: -report[name]["f1_macro"])
     winner, runner_up = ordered[:2]
     difference = 100 * (report[winner]["f1_macro"] - report[runner_up]["f1_macro"])
+    unit = "pontos percentuais" if difference >= 2 else "ponto percentual"
     result_table = table(
         ["Método", "F1 macro", "Cobertura", "Ajuste (s)", "Inferência (s)"],
         [[NAMES[method], decimal(report[method]["f1_macro"], 4),
@@ -178,10 +179,9 @@ def build(output: Path, source: dict, classical: dict, pilot: dict, manifest: di
 </header>
 <main>
 <section id="comparacao">
-<h2>Comparação em {sample_size} relatos</h2>
+<h2>Comparação em {integer(sample_size)} relatos</h2>
 <p><strong>{winner_name}</strong> obteve o maior F1 macro para concordância com o componente registrado.
-A diferença para {NAMES[runner_up]} foi de {decimal(difference, 2)} ponto percentual nesta amostra.
-O tamanho da diferença limita a força da comparação.</p>
+A diferença para {NAMES[runner_up]} foi de {decimal(difference, 2)} {unit} nesta amostra.</p>
 <figure><img src="f1-macro.png" alt="Gráfico de barras. Os valores de F1 macro estão na tabela a seguir.">
 <figcaption>F1 macro sobre as categorias com suporte, usando os mesmos relatos nos três métodos.</figcaption></figure>
 {result_table}
@@ -197,8 +197,8 @@ O tamanho da diferença limita a força da comparação.</p>
 <h2>Piloto e custos</h2>
 <p>Os modelos do Ollama receberam os mesmos {len(pilot["casos"])} relatos de 2023 e um exemplo
 de treino por categoria. O maior F1 macro selecionou <strong>{model}</strong>.
-A latência p90 de {decimal(budget["p90_piloto_s"])} s permitiu atingir o teto de {budget["teto"]}
-relatos com orçamento de 30 minutos e margem de 20%.</p>
+A latência p90 de {decimal(budget["p90_piloto_s"])} s, com orçamento de 30 minutos e margem de 20%,
+definiu o teste de {integer(budget["tamanho"])} relatos.</p>
 {pilot_table}
 <p>No teste, o LLM levou {decimal(operational["inferencia_s"], 2)} s em chamadas sequenciais,
 com mediana de {decimal(operational["mediana_s"])} s e p90 de {decimal(operational["p90_s"])} s.
@@ -212,7 +212,7 @@ A execução foi local, sem cobrança por requisição. O consumo de energia fic
 <h2>Método e limites</h2>
 <p>Treino inicial de 2020 a 2022, validação em 2023 e teste em 2024, pela data de recebimento.
 A regressão {weight} foi escolhida em 2023. Os dois métodos clássicos foram reajustados
-com 2020–2023. A seleção estratificada tem semente 42 e cobre {sample_size} dos
+com 2020–2023. A seleção estratificada tem semente 42 e cobre {integer(sample_size)} dos
 {integer(total_test)} relatos elegíveis de 2024 nas categorias avaliadas.</p>
 <p>Os relatos são espontâneos, e o rótulo mede o componente registrado na base.
 A escolha de cinco categorias frequentes e de reclamações com um único componente limita a

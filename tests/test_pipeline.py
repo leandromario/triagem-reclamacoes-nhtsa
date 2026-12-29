@@ -86,9 +86,10 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "mínimo"):
             stratified(rows, 12, minimum=10)
 
-    def test_budget_caps_and_preserves_minimum_rule(self):
+    def test_budget_follows_capacity_and_preserves_minimum_rule(self):
         budget = evaluation_budget(0.21, {"A": 2000, "B": 5})
-        self.assertEqual(budget["tamanho"], 300)
+        self.assertEqual(budget["tamanho"], 2005)
+        self.assertEqual(evaluation_budget(0.21, {"A": 9000, "B": 5})["tamanho"], 6857)
         self.assertEqual(budget["minimo_total"], 15)
         self.assertEqual(budget["tempo_util_s"], 1440)
         self.assertLess(evaluation_budget(110, {"A": 2000, "B": 5})["tamanho"], 15)

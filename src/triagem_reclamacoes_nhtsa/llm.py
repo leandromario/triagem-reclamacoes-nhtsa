@@ -21,6 +21,7 @@ CONFIG = {
     "keep_alive": "5m",
 }
 TIMEOUT = 60
+SAVE_EVERY = 50
 FAILURES = {"timeout", "erro_http", "erro_conexao", "json_invalido", "categoria_desconhecida"}
 SYSTEM = (
     "Classify the automotive complaint into the single recorded component that best matches "
@@ -143,11 +144,14 @@ def run_cases(
         raise ValueError("IDs divergentes na retomada da inferência.")
     messages = prompt(labels, examples)
     output_schema = schema(labels)
-    for row in rows[len(predictions):]:
-        predictions.append(classify_case(client, model, messages, output_schema, row))
+    try:
+        for row in rows[len(predictions):]:
+            predictions.append(classify_case(client, model, messages, output_schema, row))
+            if len(predictions) % SAVE_EVERY == 0 or len(predictions) == len(rows):
+                write_json(path, old)
+                print(f"{model}: {len(predictions)}/{len(rows)}", flush=True)
+    finally:
         write_json(path, old)
-        if len(predictions) % 10 == 0 or len(predictions) == len(rows):
-            print(f"{model}: {len(predictions)}/{len(rows)}", flush=True)
     return predictions
 
 

@@ -1,45 +1,45 @@
 {
   "majoritaria": {
-    "f1_macro": 0.10074812967581048,
-    "casos": 300,
-    "validas": 300,
+    "f1_macro": 0.10042629571460623,
+    "casos": 6676,
+    "validas": 6676,
     "cobertura": 1.0,
     "por_categoria": {
       "ENGINE": {
-        "precisao": 0.33666666666666667,
+        "precisao": 0.335230677052127,
         "revocacao": 1.0,
-        "f1": 0.5037406483790524,
-        "suporte": 101
+        "f1": 0.5021314785730312,
+        "suporte": 2238
       },
       "POWER TRAIN": {
         "precisao": 0.0,
         "revocacao": 0.0,
         "f1": 0.0,
-        "suporte": 67
+        "suporte": 1496
       },
       "ELECTRICAL SYSTEM": {
         "precisao": 0.0,
         "revocacao": 0.0,
         "f1": 0.0,
-        "suporte": 48
+        "suporte": 1066
       },
       "STEERING": {
         "precisao": 0.0,
         "revocacao": 0.0,
         "f1": 0.0,
-        "suporte": 51
+        "suporte": 1142
       },
       "AIR BAGS": {
         "precisao": 0.0,
         "revocacao": 0.0,
         "f1": 0.0,
-        "suporte": 33
+        "suporte": 734
       }
     },
     "sem_suporte": [],
     "confusao": {
       "ENGINE": {
-        "ENGINE": 101,
+        "ENGINE": 2238,
         "POWER TRAIN": 0,
         "ELECTRICAL SYSTEM": 0,
         "STEERING": 0,
@@ -47,7 +47,7 @@
         "INVÁLIDA": 0
       },
       "POWER TRAIN": {
-        "ENGINE": 67,
+        "ENGINE": 1496,
         "POWER TRAIN": 0,
         "ELECTRICAL SYSTEM": 0,
         "STEERING": 0,
@@ -55,7 +55,7 @@
         "INVÁLIDA": 0
       },
       "ELECTRICAL SYSTEM": {
-        "ENGINE": 48,
+        "ENGINE": 1066,
         "POWER TRAIN": 0,
         "ELECTRICAL SYSTEM": 0,
         "STEERING": 0,
@@ -63,7 +63,7 @@
         "INVÁLIDA": 0
       },
       "STEERING": {
-        "ENGINE": 51,
+        "ENGINE": 1142,
         "POWER TRAIN": 0,
         "ELECTRICAL SYSTEM": 0,
         "STEERING": 0,
@@ -71,7 +71,7 @@
         "INVÁLIDA": 0
       },
       "AIR BAGS": {
-        "ENGINE": 33,
+        "ENGINE": 734,
         "POWER TRAIN": 0,
         "ELECTRICAL SYSTEM": 0,
         "STEERING": 0,
@@ -80,184 +80,184 @@
       }
     },
     "operacao": {
-      "ajuste_s": 0.025805776997003704,
-      "inferencia_s": 0.00021798999659949914,
+      "ajuste_s": 0.020379043999128044,
+      "inferencia_s": 0.00010007099626818672,
       "classe_majoritaria": "ENGINE"
     }
   },
   "tfidf": {
-    "f1_macro": 0.9012949572207785,
-    "casos": 300,
-    "validas": 300,
+    "f1_macro": 0.922149041583037,
+    "casos": 6676,
+    "validas": 6676,
     "cobertura": 1.0,
     "por_categoria": {
       "ENGINE": {
-        "precisao": 0.8952380952380953,
-        "revocacao": 0.9306930693069307,
-        "f1": 0.912621359223301,
-        "suporte": 101
+        "precisao": 0.906805374945817,
+        "revocacao": 0.934763181411975,
+        "f1": 0.9205720572057206,
+        "suporte": 2238
       },
       "POWER TRAIN": {
-        "precisao": 0.9354838709677419,
-        "revocacao": 0.8656716417910447,
-        "f1": 0.8992248062015504,
-        "suporte": 67
+        "precisao": 0.8970189701897019,
+        "revocacao": 0.8850267379679144,
+        "f1": 0.8909825033647375,
+        "suporte": 1496
       },
       "ELECTRICAL SYSTEM": {
-        "precisao": 0.7962962962962963,
-        "revocacao": 0.8958333333333334,
-        "f1": 0.8431372549019608,
-        "suporte": 48
+        "precisao": 0.905511811023622,
+        "revocacao": 0.8630393996247655,
+        "f1": 0.8837656099903939,
+        "suporte": 1066
       },
       "STEERING": {
-        "precisao": 1.0,
-        "revocacao": 0.9215686274509803,
-        "f1": 0.9591836734693877,
-        "suporte": 51
+        "precisao": 0.976063829787234,
+        "revocacao": 0.9640980735551664,
+        "f1": 0.9700440528634361,
+        "suporte": 1142
       },
       "AIR BAGS": {
-        "precisao": 0.90625,
-        "revocacao": 0.8787878787878788,
-        "f1": 0.8923076923076924,
-        "suporte": 33
+        "precisao": 0.9359145527369827,
+        "revocacao": 0.9550408719346049,
+        "f1": 0.9453809844908968,
+        "suporte": 734
       }
     },
     "sem_suporte": [],
     "confusao": {
       "ENGINE": {
-        "ENGINE": 94,
-        "POWER TRAIN": 1,
-        "ELECTRICAL SYSTEM": 4,
-        "STEERING": 0,
-        "AIR BAGS": 2,
+        "ENGINE": 2092,
+        "POWER TRAIN": 99,
+        "ELECTRICAL SYSTEM": 36,
+        "STEERING": 2,
+        "AIR BAGS": 9,
         "INVÁLIDA": 0
       },
       "POWER TRAIN": {
-        "ENGINE": 6,
-        "POWER TRAIN": 58,
-        "ELECTRICAL SYSTEM": 3,
-        "STEERING": 0,
-        "AIR BAGS": 0,
+        "ENGINE": 121,
+        "POWER TRAIN": 1324,
+        "ELECTRICAL SYSTEM": 26,
+        "STEERING": 13,
+        "AIR BAGS": 12,
         "INVÁLIDA": 0
       },
       "ELECTRICAL SYSTEM": {
-        "ENGINE": 3,
-        "POWER TRAIN": 2,
-        "ELECTRICAL SYSTEM": 43,
-        "STEERING": 0,
-        "AIR BAGS": 0,
+        "ENGINE": 74,
+        "POWER TRAIN": 43,
+        "ELECTRICAL SYSTEM": 920,
+        "STEERING": 12,
+        "AIR BAGS": 17,
         "INVÁLIDA": 0
       },
       "STEERING": {
-        "ENGINE": 1,
-        "POWER TRAIN": 1,
-        "ELECTRICAL SYSTEM": 1,
-        "STEERING": 47,
-        "AIR BAGS": 1,
+        "ENGINE": 8,
+        "POWER TRAIN": 8,
+        "ELECTRICAL SYSTEM": 15,
+        "STEERING": 1101,
+        "AIR BAGS": 10,
         "INVÁLIDA": 0
       },
       "AIR BAGS": {
-        "ENGINE": 1,
-        "POWER TRAIN": 0,
-        "ELECTRICAL SYSTEM": 3,
+        "ENGINE": 12,
+        "POWER TRAIN": 2,
+        "ELECTRICAL SYSTEM": 19,
         "STEERING": 0,
-        "AIR BAGS": 29,
+        "AIR BAGS": 701,
         "INVÁLIDA": 0
       }
     },
     "operacao": {
-      "ajuste_s": 16.86171804899641,
-      "inferencia_s": 0.023990826004592236
+      "ajuste_s": 16.39113524500135,
+      "inferencia_s": 0.47385586999735096
     }
   },
   "llm": {
-    "f1_macro": 0.9046759819370453,
-    "casos": 300,
-    "validas": 300,
+    "f1_macro": 0.8931887742593945,
+    "casos": 6676,
+    "validas": 6676,
     "cobertura": 1.0,
     "por_categoria": {
       "ENGINE": {
-        "precisao": 0.8727272727272727,
-        "revocacao": 0.9504950495049505,
-        "f1": 0.909952606635071,
-        "suporte": 101
+        "precisao": 0.9018885306310456,
+        "revocacao": 0.8748882931188561,
+        "f1": 0.8881832615105466,
+        "suporte": 2238
       },
       "POWER TRAIN": {
-        "precisao": 0.8571428571428571,
-        "revocacao": 0.8955223880597015,
-        "f1": 0.8759124087591241,
-        "suporte": 67
+        "precisao": 0.783768115942029,
+        "revocacao": 0.9037433155080213,
+        "f1": 0.8394908413536168,
+        "suporte": 1496
       },
       "ELECTRICAL SYSTEM": {
-        "precisao": 0.9487179487179487,
-        "revocacao": 0.7708333333333334,
-        "f1": 0.8505747126436781,
-        "suporte": 48
+        "precisao": 0.9344632768361582,
+        "revocacao": 0.775797373358349,
+        "f1": 0.8477703741670938,
+        "suporte": 1066
       },
       "STEERING": {
-        "precisao": 0.9423076923076923,
-        "revocacao": 0.9607843137254902,
-        "f1": 0.9514563106796117,
-        "suporte": 51
+        "precisao": 0.9161129568106312,
+        "revocacao": 0.9658493870402802,
+        "f1": 0.9403239556692242,
+        "suporte": 1142
       },
       "AIR BAGS": {
-        "precisao": 1.0,
-        "revocacao": 0.8787878787878788,
-        "f1": 0.9354838709677419,
-        "suporte": 33
+        "precisao": 0.9797395079594791,
+        "revocacao": 0.9223433242506812,
+        "f1": 0.9501754385964912,
+        "suporte": 734
       }
     },
     "sem_suporte": [],
     "confusao": {
       "ENGINE": {
-        "ENGINE": 96,
-        "POWER TRAIN": 5,
-        "ELECTRICAL SYSTEM": 0,
-        "STEERING": 0,
-        "AIR BAGS": 0,
+        "ENGINE": 1958,
+        "POWER TRAIN": 246,
+        "ELECTRICAL SYSTEM": 28,
+        "STEERING": 5,
+        "AIR BAGS": 1,
         "INVÁLIDA": 0
       },
       "POWER TRAIN": {
-        "ENGINE": 5,
-        "POWER TRAIN": 60,
-        "ELECTRICAL SYSTEM": 1,
-        "STEERING": 1,
-        "AIR BAGS": 0,
+        "ENGINE": 92,
+        "POWER TRAIN": 1352,
+        "ELECTRICAL SYSTEM": 16,
+        "STEERING": 34,
+        "AIR BAGS": 2,
         "INVÁLIDA": 0
       },
       "ELECTRICAL SYSTEM": {
-        "ENGINE": 5,
-        "POWER TRAIN": 4,
-        "ELECTRICAL SYSTEM": 37,
-        "STEERING": 2,
-        "AIR BAGS": 0,
+        "ENGINE": 77,
+        "POWER TRAIN": 98,
+        "ELECTRICAL SYSTEM": 827,
+        "STEERING": 56,
+        "AIR BAGS": 8,
         "INVÁLIDA": 0
       },
       "STEERING": {
-        "ENGINE": 0,
-        "POWER TRAIN": 1,
-        "ELECTRICAL SYSTEM": 1,
-        "STEERING": 49,
-        "AIR BAGS": 0,
+        "ENGINE": 4,
+        "POWER TRAIN": 22,
+        "ELECTRICAL SYSTEM": 10,
+        "STEERING": 1103,
+        "AIR BAGS": 3,
         "INVÁLIDA": 0
       },
       "AIR BAGS": {
-        "ENGINE": 4,
-        "POWER TRAIN": 0,
-        "ELECTRICAL SYSTEM": 0,
-        "STEERING": 0,
-        "AIR BAGS": 29,
+        "ENGINE": 40,
+        "POWER TRAIN": 7,
+        "ELECTRICAL SYSTEM": 4,
+        "STEERING": 6,
+        "AIR BAGS": 677,
         "INVÁLIDA": 0
       }
     },
     "operacao": {
-      "inferencia_s": 61.861983189955936,
-      "mediana_s": 0.17459166650223779,
-      "p90_s": 0.22328173099958804,
-      "tokens_entrada": 215698,
-      "tokens_saida": 2465,
-      "casos_com_tokens_entrada": 300,
-      "casos_com_tokens_saida": 300,
+      "inferencia_s": 1202.5900342032182,
+      "mediana_s": 0.17356201499933377,
+      "p90_s": 0.22064937299728626,
+      "tokens_entrada": 4801874,
+      "tokens_saida": 55274,
+      "casos_com_tokens_entrada": 6676,
+      "casos_com_tokens_saida": 6676,
       "falhas": {}
     }
   }

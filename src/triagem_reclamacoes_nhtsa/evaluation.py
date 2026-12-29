@@ -22,9 +22,9 @@ def evaluation_budget(p90: float, support: dict[str, int]) -> dict:
     minimum = sum(min(10, total) for total in support.values())
     return {
         "orcamento_s": seconds, "margem": margin, "tempo_util_s": usable,
-        "p90_piloto_s": p90, "capacidade_estimada": capacity, "teto": 300,
+        "p90_piloto_s": p90, "capacidade_estimada": capacity,
         "minimo_por_categoria": 10, "minimo_total": minimum,
-        "tamanho": min(300, capacity, sum(support.values())),
+        "tamanho": min(capacity, sum(support.values())),
     }
 
 
