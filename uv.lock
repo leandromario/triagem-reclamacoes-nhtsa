@@ -267,12 +267,14 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib" },
+    { name = "numpy" },
     { name = "scikit-learn" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "matplotlib", specifier = "==3.10.8" },
+    { name = "numpy", specifier = "==2.4.6" },
     { name = "scikit-learn", specifier = "==1.7.2" },
 ]
 

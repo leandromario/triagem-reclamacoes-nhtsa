@@ -18,3 +18,4 @@
 - O teste passou de 300 para 6.676 relatos com a remoção do teto fixo. O tamanho segue a regra de orçamento do [protocolo](docs/protocolo.md#seleção-dos-relatos).
 - O F1 macro foi 0,9221 para TF-IDF, 0,8932 para Qwen3 e 0,1004 para a classe majoritária. A ordem entre os dois primeiros se inverteu em relação à primeira avaliação.
 - Sem os 125 relatos comuns à primeira amostra, os valores foram 0,9221 e 0,8929. O LLM repetiu as 125 previsões comuns.
+- O bootstrap pareado deu intervalo de 95% de 2,20 a 3,58 pontos percentuais para a diferença de F1 macro a favor do TF-IDF. [Intervalos](resultados/comparacao.json)

@@ -6,7 +6,11 @@ readme = "README.md"
 license = "MIT"
 authors = [{ name = "Leandro Mario" }]
 requires-python = "==3.11.11"
-dependencies = ["matplotlib==3.10.8", "scikit-learn==1.7.2"]
+dependencies = [
+    "matplotlib==3.10.8",
+    "numpy==2.4.6",
+    "scikit-learn==1.7.2",
+]
 
 [project.scripts]
 triagem = "triagem_reclamacoes_nhtsa:main"

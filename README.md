@@ -4,11 +4,11 @@ Projeto integrador que compara classe majoritária, TF-IDF com regressão logís
 
 ## Pergunta e resultados
 
-**Qual abordagem identifica melhor o componente registrado a partir da descrição da reclamação?** Em 6.676 relatos de 2024, o TF-IDF com regressão logística obteve o maior F1 macro (0,9221), seguido pelo `qwen3:4b-instruct` (0,8932) e pela classe majoritária (0,1004). A diferença entre os classificadores de texto foi de 2,90 pontos percentuais. O TF-IDF aprendeu com 75.945 relatos rotulados, e o LLM recebeu cinco exemplos no prompt. O LLM retornou uma categoria válida em todos os casos.
+**Qual abordagem identifica melhor o componente registrado a partir da descrição da reclamação?** Em 6.676 relatos de 2024, o TF-IDF com regressão logística obteve o maior F1 macro (0,9221), seguido pelo `qwen3:4b-instruct` (0,8932) e pela classe majoritária (0,1004). A diferença entre os classificadores de texto foi de 2,90 pontos percentuais, com intervalo de 95% de 2,20 a 3,58. O TF-IDF aprendeu com 75.945 relatos rotulados, e o LLM recebeu cinco exemplos no prompt. O LLM retornou uma categoria válida em todos os casos.
 
 ![F1 macro de 0,1004 para a classe majoritária, 0,9221 para TF-IDF e 0,8932 para Qwen3](docs/f1-macro.png)
 
-A maior diferença de F1 ocorreu em `POWER TRAIN` (0,891 para a regressão e 0,839 para o LLM). O LLM atribuiu a essa categoria 246 relatos registrados como `ENGINE`, frente a 99 da regressão. Em `ELECTRICAL SYSTEM`, a regressão teve revocação de 0,863, e o LLM, de 0,776. Em `AIR BAGS`, os dois ficaram próximos, com F1 de 0,945 e 0,950. [Métricas por classe](resultados/metricas.json)
+A maior diferença de F1 ocorreu em `POWER TRAIN` (0,891 para a regressão e 0,839 para o LLM). O LLM atribuiu a essa categoria 246 relatos registrados como `ENGINE`, frente a 99 da regressão. Em `ELECTRICAL SYSTEM`, a regressão teve revocação de 0,863, e o LLM, de 0,776. Em `AIR BAGS`, os dois ficaram próximos, com F1 de 0,945 e 0,950, e o intervalo da diferença inclui zero. [Métricas por classe](resultados/metricas.json) · [Intervalos](resultados/comparacao.json)
 
 Uma primeira avaliação, com 300 relatos, havia dado vantagem de 0,34 ponto percentual ao LLM. A ordem se inverteu na amostra ampliada. [Protocolo](docs/protocolo.md#seleção-dos-relatos)
 
@@ -39,6 +39,7 @@ O dicionário detalha as posições e os filtros. O pacote público contém IDs 
 - O treino inicial usa 2020–2022. Na validação de 2023, a regressão sem pesos por classe obteve F1 macro de 0,9174 e superou a configuração com pesos balanceados (0,9173). O baseline e a regressão foram reajustados com 2020–2023. [Protocolo](docs/protocolo.md) · [Validação clássica](resultados/classicos.json)
 - O piloto usou 50 casos comuns de 2023, um exemplo de treino por categoria e esquema JSON restrito. O `qwen3:4b-instruct` marcou 0,9086 de F1 macro contra 0,7569 do `qwen2.5:3b`. O p90 de 0,216 s e o orçamento de 30 minutos com 20% de margem definiram o teste de 6.676 relatos. [Piloto](resultados/piloto.json)
 - O sorteio estratificado de 2024 usou semente 42. O manifesto foi congelado antes das previsões. A avaliação inclui precisão, revocação, F1 e suporte por categoria, além de cobertura e uma coluna para previsões inválidas na matriz de confusão. [Manifesto de teste](resultados/teste.json) · [Previsões](resultados/previsoes.json)
+- O intervalo da diferença vem de um bootstrap pareado com 10.000 reamostras, sorteadas dentro de cada categoria com semente 42. Cada reamostra usa os mesmos relatos para os dois métodos. [Protocolo](docs/protocolo.md#incerteza-da-comparação)
 - No teste, o TF-IDF levou 16,39 s para ajuste e 0,47 s para prever em lote. O LLM somou 1.202,59 s (cerca de 20 minutos) em requisições sequenciais, com 4.801.874 tokens de entrada e 55.274 de saída segundo o Ollama. A medição foi feita em Linux x86_64 com uma NVIDIA GeForce RTX 4050 Laptop de 6 GB e Ollama 0.33.3. As chamadas locais não têm tarifa por requisição. O projeto não mediu consumo energético.
 
 ## Reprodução
@@ -75,7 +76,7 @@ Se a NHTSA atualizar o ZIP, use `triagem obter-dados --arquivo /caminho/arquivo.
 
 Os relatos são espontâneos e os rótulos podem conter ambiguidades. A análise mede concordância com a categoria registrada e não estima taxas de defeito nem confirma diagnósticos. O resultado se restringe a reclamações com um componente e às cinco categorias frequentes. O mascaramento por padrões não garante a remoção de todos os identificadores. A cobertura dos dados de pré-treino dos modelos é desconhecida.
 
-A diferença de 2,90 pontos percentuais vem de uma amostra única e ainda não traz intervalo de incerteza. O tamanho do teste foi ampliado depois de conhecido o resultado da primeira avaliação. Os próximos passos são calcular intervalos pareados e revisar manualmente discordâncias entre componentes próximos, como `ENGINE` e `POWER TRAIN`, usando os relatos mantidos localmente.
+O intervalo da diferença descreve a variação da amostra de teste e não cobre mudanças de prompt, de exemplos ou de modelo. O tamanho do teste foi ampliado depois de conhecido o resultado da primeira avaliação. Os próximos passos são medir a sensibilidade do LLM à escolha dos exemplos e revisar manualmente discordâncias entre componentes próximos, como `ENGINE` e `POWER TRAIN`, usando os relatos mantidos localmente.
 
 ## Autoria e contato
 

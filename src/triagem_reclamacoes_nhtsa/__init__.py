@@ -40,13 +40,14 @@ def main() -> None:
             from .evaluation import validate_package
 
             source = read_json(Path("data/fonte.json"))
-            classical, pilot_data, manifest, metrics = validate_package(args.pacote, source)
+            classical, pilot_data, manifest, metrics, comparison = validate_package(args.pacote, source)
             if args.command == "gerar-relatorio":
                 from .report import build
 
-                build(args.saida, source, classical, pilot_data, manifest, metrics)
+                build(args.saida, source, classical, pilot_data, manifest, metrics, comparison)
             result = {"casos": len(manifest["casos"]),
-                      "f1_macro": {name: score["f1_macro"] for name, score in metrics.items()}}
+                      "f1_macro": {name: score["f1_macro"] for name, score in metrics.items()},
+                      "diferenca_f1_macro": comparison["f1_macro"]["diferenca"]}
         else:
             folder, source = active_source(args.local)
             if args.command == "auditar-dados":

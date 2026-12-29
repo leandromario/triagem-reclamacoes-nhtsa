@@ -76,6 +76,10 @@ def plot_f1(path: Path, report: dict) -> None:
     chart.savefig(path, facecolor="white")
 
 
+def points(value: float) -> str:
+    return decimal(100 * value, 2).replace("-", "−")
+
+
 def table(headers: list[str], rows: list[list], *, highlight_diagonal: bool = False) -> str:
     cells = []
     for index, (label, *values) in enumerate(rows):
@@ -105,10 +109,12 @@ def most_common_error(report: dict) -> str:
     return f"Erros mais frequentes ({maximum} em cada par). " + ", ".join(pairs) + "."
 
 
-def build(output: Path, source: dict, classical: dict, pilot: dict, manifest: dict, report: dict) -> None:
+def build(output: Path, source: dict, classical: dict, pilot: dict, manifest: dict, report: dict,
+          comparison: dict) -> None:
     output.mkdir(parents=True, exist_ok=True)
     plot_f1(output / "f1-macro.png", report)
     write_json(output / "metricas.json", report)
+    write_json(output / "comparacao.json", comparison)
 
     labels = manifest["categorias"]
     sample_size = len(manifest["casos"])
@@ -125,6 +131,24 @@ def build(output: Path, source: dict, classical: dict, pilot: dict, manifest: di
           decimal(report[method]["operacao"]["inferencia_s"], 6 if method == BASELINE else 3)]
          for method in METHODS],
     )
+    macro = comparison["f1_macro"]["diferenca"]
+    low, high = macro["intervalo"]
+    if low > 0:
+        reading = "O intervalo fica acima de zero e indica vantagem do TF-IDF neste recorte."
+    elif high < 0:
+        reading = "O intervalo fica abaixo de zero e indica vantagem do LLM neste recorte."
+    else:
+        reading = "O intervalo inclui zero e não permite separar os dois métodos."
+    gap_table = table(
+        ["F1", "TF-IDF − LLM (p.p.)", "Intervalo de 95% (p.p.)"],
+        [[name, points(value), f"{points(limits[0])} a {points(limits[1])}"]
+         for name, value, limits in [
+             ("Macro", macro["valor"], macro["intervalo"]),
+             *((label, item["diferenca"], item["intervalo"])
+               for label, item in comparison["f1_por_categoria"].items()),
+         ]],
+    )
+    hits = comparison["acertos"]
     details = []
     for method in METHODS:
         values = report[method]
@@ -185,6 +209,14 @@ A diferença para {NAMES[runner_up]} foi de {decimal(difference, 2)} {unit} nest
 <figure><img src="f1-macro.png" alt="Gráfico de barras. Os valores de F1 macro estão na tabela a seguir.">
 <figcaption>F1 macro sobre as categorias com suporte, usando os mesmos relatos nos três métodos.</figcaption></figure>
 {result_table}
+<h3>Incerteza da diferença</h3>
+<p>{reading} O cálculo usa {integer(comparison["reamostras"])} reamostras pareadas dos relatos,
+sorteadas dentro de cada categoria.</p>
+{gap_table}
+<p>Os dois métodos acertaram {integer(hits["ambos"])} relatos em comum. Só o TF-IDF acertou
+{integer(hits["somente_tfidf"])}, só o LLM acertou {integer(hits["somente_llm"])} e nenhum acertou
+{integer(hits["nenhum"])}. O intervalo descreve a variação da amostra de teste. Ele não cobre mudanças
+de prompt, de exemplos ou de modelo. Os intervalos por categoria não têm correção para comparações múltiplas.</p>
 </section>
 <section id="categorias">
 <h2>Desempenho por categoria</h2>

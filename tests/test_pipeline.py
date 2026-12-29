@@ -6,6 +6,7 @@ from unittest.mock import Mock
 from zipfile import ZipFile
 
 from triagem_reclamacoes_nhtsa.audit import POSITIONS, audit
+from triagem_reclamacoes_nhtsa.comparison import paired_comparison
 from triagem_reclamacoes_nhtsa.evaluation import evaluation_budget
 from triagem_reclamacoes_nhtsa.llm import classify_case, schema
 from triagem_reclamacoes_nhtsa.metrics import INVALID, classification
@@ -128,3 +129,20 @@ class LlmAndMetricsTests(unittest.TestCase):
             classification(expected, predictions[:1], ["A", "B"])
         with self.assertRaisesRegex(ValueError, "repetidos"):
             classification(expected, [predictions[0], predictions[0]], ["A", "B"])
+
+    def test_paired_interval_matches_metrics_and_separates_methods(self):
+        labels = ["A", "B", "C"]
+        cases = [{"id": str(index), "categoria": "AB"[index % 2]} for index in range(80)]
+        right = [{"id": case["id"], "previsao": case["categoria"]} for case in cases]
+        worse = [{**row, "previsao": None if index < 20 else row["previsao"]} for index, row in enumerate(right)]
+
+        same = paired_comparison(cases, {"tfidf": {"previsoes": worse}, "llm": {"previsoes": worse[::-1]}}, labels, 200)
+        self.assertEqual(same["f1_macro"]["diferenca"], {"valor": 0.0, "intervalo": [0.0, 0.0]})
+
+        methods = {"tfidf": {"previsoes": right}, "llm": {"previsoes": worse}}
+        result = paired_comparison(cases, methods, labels, 200)
+        self.assertEqual(result, paired_comparison(cases, methods, labels, 200))
+        self.assertAlmostEqual(result["f1_macro"]["llm"]["valor"], classification(cases, worse, labels)["f1_macro"])
+        self.assertGreater(result["f1_macro"]["diferenca"]["intervalo"][0], 0)
+        self.assertEqual(set(result["f1_por_categoria"]), {"A", "B"})
+        self.assertEqual(result["acertos"], {"ambos": 60, "somente_tfidf": 20, "somente_llm": 0, "nenhum": 0})

@@ -1,0 +1,74 @@
+{
+  "diferenca": "tfidf - llm",
+  "metodo": "bootstrap percentil pareado e estratificado por categoria",
+  "reamostras": 10000,
+  "confianca": 0.95,
+  "semente": 42,
+  "casos": 6676,
+  "f1_macro": {
+    "tfidf": {
+      "valor": 0.922149041583037,
+      "intervalo": [
+        0.9156171969847738,
+        0.9285104452994185
+      ]
+    },
+    "llm": {
+      "valor": 0.8931887742593945,
+      "intervalo": [
+        0.8859649092528408,
+        0.9005440291813174
+      ]
+    },
+    "diferenca": {
+      "valor": 0.02896026732364254,
+      "intervalo": [
+        0.02196852857710158,
+        0.03584874014286899
+      ]
+    }
+  },
+  "f1_por_categoria": {
+    "ENGINE": {
+      "diferenca": 0.032388795695173944,
+      "intervalo": [
+        0.023344515222414992,
+        0.0416268072838148
+      ]
+    },
+    "POWER TRAIN": {
+      "diferenca": 0.051491662011120654,
+      "intervalo": [
+        0.03994226241151904,
+        0.06279710819461393
+      ]
+    },
+    "ELECTRICAL SYSTEM": {
+      "diferenca": 0.03599523582330011,
+      "intervalo": [
+        0.01946919611433979,
+        0.05300586625409203
+      ]
+    },
+    "STEERING": {
+      "diferenca": 0.02972009719421187,
+      "intervalo": [
+        0.019926237409955045,
+        0.039175931466640904
+      ]
+    },
+    "AIR BAGS": {
+      "diferenca": -0.004794454105594426,
+      "intervalo": [
+        -0.017005420455736747,
+        0.007870105248347357
+      ]
+    }
+  },
+  "acertos": {
+    "ambos": 5744,
+    "somente_tfidf": 394,
+    "somente_llm": 173,
+    "nenhum": 365
+  }
+}

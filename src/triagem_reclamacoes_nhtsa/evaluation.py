@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 from .classical import BASELINE, LLM, METHODS, TFIDF, fit_predict
+from .comparison import paired_comparison
 from .llm import FAILURES, MODELS, Ollama, examples_from_train, rank_models, run_cases
 from .metrics import classification, operations
 from .protocol import SEED, TEST, public_cases, select_period, stratified
@@ -89,9 +90,10 @@ def evaluate(folder: Path, source: dict, output: Path, client: Ollama) -> dict:
     output_data["metodos"][LLM] = {"previsoes": predictions, "operacao": operations(predictions)}
 
     summary = summarize(manifest, output_data)
+    comparison = paired_comparison(manifest["casos"], output_data["metodos"], labels)
     for name, data in [
         ("classicos", classical), ("piloto", pilot), ("teste", manifest),
-        ("previsoes", output_data), ("metricas", summary),
+        ("previsoes", output_data), ("metricas", summary), ("comparacao", comparison),
     ]:
         write_json(output / f"{name}.json", data)
     return summary
@@ -152,7 +154,7 @@ def summarize(manifest: dict, output_data: dict) -> dict:
     return report
 
 
-def validate_package(output: Path, source: dict) -> tuple[dict, dict, dict, dict]:
+def validate_package(output: Path, source: dict) -> tuple[dict, dict, dict, dict, dict]:
     classical = read_json(output / "classicos.json")
     pilot_path, test_path = output / "piloto.json", output / "teste.json"
     pilot = read_json(pilot_path)
@@ -199,4 +201,7 @@ def validate_package(output: Path, source: dict) -> tuple[dict, dict, dict, dict
     report = summarize(manifest, predictions)
     if read_json(output / "metricas.json") != report:
         raise ValueError("As métricas finais versionadas divergem das previsões.")
-    return classical, pilot, manifest, report
+    comparison = paired_comparison(manifest["casos"], predictions["metodos"], labels)
+    if read_json(output / "comparacao.json") != comparison:
+        raise ValueError("O intervalo versionado diverge das previsões.")
+    return classical, pilot, manifest, report, comparison
