@@ -81,4 +81,4 @@ A diferença de 2,90 pontos percentuais vem de uma amostra única e ainda não t
 
 Leandro Mario. [Perfil no GitHub](https://github.com/leandromario)
 
-**Uso de IA.** O assistente Codex apoiou a implementação, os testes, a redação e a automação da publicação. Os resultados foram calculados a partir da base oficial e das respostas dos dois modelos locais. A comparação clássica e as métricas usam scikit-learn. As figuras usam Matplotlib. [scikit-learn](https://scikit-learn.org/stable/) · [Matplotlib](https://matplotlib.org/) · [Ollama](https://ollama.com/)
+**Uso de IA.** Assistentes de IA apoiaram a implementação, os testes, a análise, a redação e a automação da publicação. Os resultados foram calculados a partir da base oficial e das respostas dos dois modelos locais. A comparação clássica e as métricas usam scikit-learn. As figuras usam Matplotlib. [scikit-learn](https://scikit-learn.org/stable/) · [Matplotlib](https://matplotlib.org/) · [Ollama](https://ollama.com/)
