@@ -1,3 +1,82 @@
 # Triagem de reclamações automotivas da NHTSA
 
-Este projeto compara classe majoritária, TF-IDF com regressão logística e um LLM local para identificar o componente registrado em reclamações automotivas da NHTSA.
+Projeto integrador que compara classe majoritária, TF-IDF com regressão logística e um modelo de linguagem local para classificar reclamações automotivas. A avaliação usa uma divisão temporal e previsões verificáveis sobre os mesmos relatos.
+
+## Pergunta e resultados
+
+**Qual abordagem identifica melhor o componente registrado a partir da descrição da reclamação?** Em 300 relatos de 2024, o `qwen3:4b-instruct` obteve o maior F1 macro (0,9047), seguido pelo TF-IDF com regressão logística (0,9013) e pela classe majoritária (0,1007). A diferença entre os classificadores de texto foi de 0,34 ponto percentual nesta amostra. O LLM retornou uma categoria válida em todos os casos.
+
+![F1 macro de 0,1007 para a classe majoritária, 0,9013 para TF-IDF e 0,9047 para Qwen3](docs/f1-macro.png)
+
+A regressão obteve revocação de 0,896 em `ELECTRICAL SYSTEM`, frente a 0,771 do LLM. Em `AIR BAGS`, ambos tiveram revocação de 0,879, com precisão de 0,906 para a regressão e 1,000 para o LLM. A concordância varia por categoria. [Métricas por classe](resultados/metricas.json)
+
+## Relatório publicado
+
+[Relatório no GitHub Pages](https://leandromario.github.io/triagem-reclamacoes-nhtsa/)
+
+[![Relatório e GitHub Pages](https://github.com/leandromario/triagem-reclamacoes-nhtsa/actions/workflows/relatorio.yml/badge.svg)](https://github.com/leandromario/triagem-reclamacoes-nhtsa/actions/workflows/relatorio.yml)
+
+## Dados
+
+O estudo usa o arquivo oficial de reclamações recebidas de 2020 a 2024 do Office of Defects Investigation (ODI) da NHTSA. A cópia de **29 de dezembro de 2026 (UTC)** contém 418.890 linhas. Após o agrupamento por reclamação e os filtros de qualidade, 181.940 reclamações ficaram elegíveis para a etapa temporal. O acesso é público segundo o catálogo federal, cuja ficha não especifica uma licença própria para o conjunto. A licença MIT abrange o código autoral. [Downloads oficiais](https://www.nhtsa.gov/nhtsa-datasets-and-apis#complaints) · [Catálogo federal](https://catalog.data.gov/dataset/nhtsas-office-of-defects-investigation-odi-complaints) · [Manifesto da fonte](data/fonte.json) · [Auditoria](data/auditoria.json) · [Licença do código](LICENSE)
+
+| Variável | Uso |
+| --- | --- |
+| `CMPLID` | Sequência interna da linha no leiaute da fonte. |
+| `ODINO` | Referência da reclamação usada para agrupar linhas do mesmo caso. |
+| `PROD_TYPE` | Tipo de produto usado para reter veículos (`V`). |
+| `LDATE` | Data de recebimento usada para definir o período. |
+| `COMPDESC` | Componente registrado, usado como rótulo de referência. |
+| `CDESCR` | Descrição da reclamação, usada como entrada de texto. |
+
+O dicionário detalha as posições e os filtros. O pacote público contém IDs opacos, categorias, previsões e medidas operacionais. As descrições, a chave dos IDs e sua correspondência com `ODINO` ficam no diretório local. [Dicionário e coleta](data/README.md)
+
+## Metodologia
+
+- O agrupamento considera todos os componentes registrados na reclamação antes da seleção de categorias. O protocolo removeu 711 ocorrências posteriores de descrições repetidas entre períodos após normalização e mascaramento.
+- O treino inicial usa 2020–2022. Na validação de 2023, a regressão sem pesos por classe obteve F1 macro de 0,9174 e superou a configuração com pesos balanceados (0,9173). O baseline e a regressão foram reajustados com 2020–2023. [Protocolo](docs/protocolo.md) · [Validação clássica](resultados/classicos.json)
+- O piloto usou 50 casos comuns de 2023, um exemplo de treino por categoria e esquema JSON restrito. O `qwen3:4b-instruct` marcou 0,9086 de F1 macro contra 0,7569 do `qwen2.5:3b`. O p90 de 0,216 s e o orçamento de 30 minutos com 20% de margem permitiram aplicar o teto de 300 relatos. [Piloto](resultados/piloto.json)
+- O sorteio estratificado de 2024 usou semente 42. O manifesto foi congelado antes das previsões. A avaliação inclui precisão, revocação, F1 e suporte por categoria, além de cobertura e uma coluna para previsões inválidas na matriz de confusão. [Manifesto de teste](resultados/teste.json) · [Previsões](resultados/previsoes.json)
+- No teste, o TF-IDF levou 16,86 s para ajuste e 0,024 s para prever em lote. O LLM somou 61,86 s em requisições sequenciais, com 215.698 tokens de entrada e 2.465 de saída segundo o Ollama. A medição foi feita em Linux x86_64 com uma NVIDIA GeForce RTX 4050 Laptop de 6 GB e Ollama 0.33.3. As chamadas locais não têm tarifa por requisição. O projeto não mediu consumo energético.
+
+## Reprodução
+
+O ambiente usa Python 3.11.11, `uv` 0.13.8 e dependências em `uv.lock`.
+
+```bash
+git clone https://github.com/leandromario/triagem-reclamacoes-nhtsa.git
+cd triagem-reclamacoes-nhtsa
+uv sync --locked
+uv run --locked python -m unittest discover -s tests -v
+uv run --locked triagem validar-pacote
+uv run --locked triagem gerar-relatorio
+```
+
+Abra `_site/index.html`. Esses comandos recalculam as métricas e geram HTML e PNG a partir das previsões publicadas. O Actions executa as mesmas verificações em `pull_request` e `push` para `main` e publica o relatório após o build de `main`. [Workflow](.github/workflows/relatorio.yml) · [Checkpoints](CHECKPOINTS.md)
+
+Para refazer a coleta e a inferência, inicie o Ollama local e disponibilize as duas versões descritas no piloto. Os comandos abaixo usam a configuração padrão de `.env.example` e um diretório de saída local para preservar a avaliação versionada.
+
+```bash
+ollama pull qwen3:4b-instruct
+ollama pull qwen2.5:3b
+uv run --locked triagem obter-dados
+uv run --locked triagem auditar-dados
+uv run --locked triagem validar-classicos
+uv run --locked triagem pilotar-llm
+uv run --locked triagem avaliar --saida local/reproducao
+uv run --locked triagem gerar-relatorio --pacote local/reproducao --saida local/site-reproducao
+```
+
+Se a NHTSA atualizar o ZIP, use `triagem obter-dados --arquivo /caminho/arquivo.zip` com uma cópia preservada cujo SHA-256 corresponda ao manifesto. `--nova-versao` abre outro recorte local. A publicação de uma nova cópia requer refazer a auditoria, o piloto, o sorteio e a avaliação e atualizar o manifesto público. Para gerar os mesmos IDs opacos, preserve o arquivo privado `local/<sha256>/chave-ids`. Sem essa chave, os IDs mudam, mas a seleção tem a mesma ordem e os mesmos relatos quando a fonte e o tamanho da amostra coincidem. Versão do modelo, hardware e latência podem alterar o piloto e o tamanho que cabe no orçamento. [API do Ollama](https://docs.ollama.com/api/chat)
+
+## Limitações e próximos passos
+
+Os relatos são espontâneos e os rótulos podem conter ambiguidades. A análise mede concordância com a categoria registrada e não estima taxas de defeito nem confirma diagnósticos. O resultado se restringe a reclamações com um componente e às cinco categorias frequentes. O mascaramento por padrões não garante a remoção de todos os identificadores. A cobertura dos dados de pré-treino dos modelos é desconhecida.
+
+A diferença de 0,34 ponto percentual foi observada em uma amostra única e fica sem intervalo de incerteza. Uma extensão seria aplicar intervalos pareados em uma amostra maior e revisar manualmente discordâncias entre componentes próximos, usando os relatos mantidos localmente.
+
+## Autoria e contato
+
+Leandro Mario. [Perfil no GitHub](https://github.com/leandromario)
+
+**Uso de IA.** O assistente Codex apoiou a implementação, os testes, a redação e a automação da publicação. Os resultados foram calculados a partir da base oficial e das respostas dos dois modelos locais. A comparação clássica e as métricas usam scikit-learn. As figuras usam Matplotlib. [scikit-learn](https://scikit-learn.org/stable/) · [Matplotlib](https://matplotlib.org/) · [Ollama](https://ollama.com/)

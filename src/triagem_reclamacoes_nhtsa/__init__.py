@@ -4,7 +4,6 @@ import argparse
 import json
 import os
 from pathlib import Path
-from urllib.error import URLError
 from zipfile import BadZipFile
 
 from .audit import audit
@@ -24,6 +23,11 @@ def main() -> None:
     commands.add_parser("pilotar-llm", help="Executa o piloto comum de 2023 com os dois LLMs")
     evaluation = commands.add_parser("avaliar", help="Congela o teste e roda os três métodos")
     evaluation.add_argument("--saida", type=Path, default=Path("resultados"))
+    validation = commands.add_parser("validar-pacote", help="Recalcula e confere as métricas versionadas")
+    validation.add_argument("--pacote", type=Path, default=Path("resultados"))
+    report = commands.add_parser("gerar-relatorio", help="Valida o pacote e gera HTML, figura e métricas")
+    report.add_argument("--pacote", type=Path, default=Path("resultados"))
+    report.add_argument("--saida", type=Path, default=Path("_site"))
     args = parser.parse_args()
     try:
         if args.command == "obter-dados":
@@ -32,6 +36,17 @@ def main() -> None:
             if source_path.is_file() and not args.nova_versao:
                 expected = read_json(source_path)
             result = acquire(args.local, original=args.arquivo, expected=expected)
+        elif args.command in {"validar-pacote", "gerar-relatorio"}:
+            from .evaluation import validate_package
+
+            source = read_json(Path("data/fonte.json"))
+            classical, pilot_data, manifest, metrics = validate_package(args.pacote, source)
+            if args.command == "gerar-relatorio":
+                from .report import build
+
+                build(args.saida, source, classical, pilot_data, manifest, metrics)
+            result = {"casos": len(manifest["casos"]),
+                      "f1_macro": {name: score["f1_macro"] for name, score in metrics.items()}}
         else:
             folder, source = active_source(args.local)
             if args.command == "auditar-dados":
@@ -66,5 +81,5 @@ def main() -> None:
                     result = {name: {"f1_macro": item["f1_macro"], "casos": item["casos"]}
                               for name, item in report.items()}
         print(json.dumps(result, ensure_ascii=False, indent=2))
-    except (ValueError, OSError, BadZipFile, URLError) as error:
+    except (ValueError, OSError, BadZipFile, KeyError, TypeError) as error:
         parser.exit(1, f"Erro: {error}\n")
